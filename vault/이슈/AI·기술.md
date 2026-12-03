@@ -11,12 +11,12 @@ tags: [이슈]
 
 ## 현재 상태
 <!-- 자동 갱신 시작 -->
-- 관심도: 보통 (0.82배, 최근 7일 / 이전 90일)
+- 관심도: 보통 (0.84배, 최근 7일 / 이전 90일)
 - 내 보유 중 노출: 없음
 - 최근 헤드라인:
-  - [New autonomous AI chips deliver several times the performance - Tech Xplore](https://news.google.com/rss/articles/CBMibEFVX3lxTFA0SjVxb2lmUHROV0d3Nkc3NTEycUY0c0EyOWJIMGszZFplamxndC1Xd29uS2t0VW9EU1o1NGNpYVotNGJLU0pWRHRsaWFGMnBjdDltUmw5Y0UwOUlISExXWTZjMGdFa2tKTnpRTA?oc=5) · Tech Xplore
-  - [Data center regulation possible by early 2027? Fort Worth council to discuss - www.kera.org](https://news.google.com/rss/articles/CBMirAFBVV95cUxOS2YyaHFmQVBQRzBLQjhTdUUtZ0NJWldjZnpsVHg0WktFTHB4MlZKMVFSbGxPSVJEUktIdmtkNGhtQk5mN05fbDB2RktwdnpvczlXWUdPVG1wQ1dQc1dxZ0p6M251a2FRdkVJLUlMM2Y2Nk80UGZFZ1BfWjZDYWwyTWVnajU3TmpYX0E0aEZldl9hSWx3N293R1ZiR1hKRFY1cmo1d1NxdDZ0Q1c4?oc=5) · www.kera.org
-  - [Huang Says Nvidia Chips Were Diverted to China, Reversing Denials - Bloomberg.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkg2bjZIWnRBRHhBR2dUWVNjUkY3a1BrWDN1WUx0V2pGUmhULWQyZUYxcjgzRVctR0lwN29Nc2NxX0xRcHllTlFXZjFIcjBqU3pxbHQ3SFRBZHA1TnVfWHdRNVVQbG5uNmo2MVJhVmZaZ1VTU3pndXJVLUgzV1Z6N3Jfb25aQzVIR2RRMXlObWRBWURPY3VRSjRGVlh5UFUtbERWeHBXUGVybzlBc2c?oc=5) · Bloomberg.com
-  - [Data center boom stays red-hot - Axios](https://news.google.com/rss/articles/CBMibEFVX3lxTE5KOGtTUHo0cEc4ZGJXZzZEOERhZ1lCUjljRXVUazlQamZZUU1LaVF2TXlDX1JGcWtFSkNuRXMwTnVuUEtaX1ctakVlYnl3cVlWcTNSd2FuNGstclkxcGU1T2RNWXRhMG00RkU4Qg?oc=5) · Axios
-  - [Jensen Huang Admits Selling AI Chips to China Under Oath, After Years of Forceful Denials - Futurism](https://news.google.com/rss/articles/CBMilAFBVV95cUxOWjF0aDRlUTgwRXV3aGY2NDhOclF1R1JvM3lBWENldjJMUDluVTV2V0x6SVlkb3N5MjNUS0J4TG5pRlppaGlBRUMtaXR1QVpOeFBNVWE5VDJIdHZEZ2pRSk9IVG41eUdoZTBQU0dBTG5xQnpEd0haTVQtQ01TdzZmZnN4OHVhNnBlcmRhWWV6RFJQYTRJ?oc=5) · Futurism
+  - [Uncovered: Nanomaterials to cool AI chips - Chemical & Engineering News](https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnlIZXphX3MzWHRxWUJiREluSzdxcEdkSjV2cU1tdHRLWUZaby1xcEdYVDlTVmhNUkRyaGZPMTZXZmlYb3liVFVaa0stNFNNdnlRRmVwQVhLYXI0ZXp6bzZkZ2JDSHB3bVRTN2ZFZm0xWm5USjRMNzBWZVpBQjU0dEJqb1I4ZEU0TGJyclQ1ZUo0M0pId09lS0U1TldaN0pD?oc=5) · Chemical & Engineering News
+  - [Vineland residents sue Microsoft over data center noise, reduced property values - WHYY](https://news.google.com/rss/articles/CBMidEFVX3lxTFBGNklzZmdMRU1KM1hxb2o3TWt1d1lqSjh6LVlSaUR1SGpzdlJUSnZ2dnUwZDZfSWM2RHl0TVlva2MweG1FOFgyd3BnTUhwZ1ZlSlpaMW95M0RxLVRwOGkwZHVmdGlxTUxrTkdSMGwxN3lpRWZR?oc=5) · WHYY
+  - [EIA Proposes Annual Survey of U.S. Data Center Energy Consumption - McGuireWoods](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRDdaNUdERm4tLVp2TkpNVzUxRmV5WWFuZVZ4QUZBb2FMNW03WVAyVllJU19GQzMzWHZsWjdNSTAyM3h0UUhMNTZFQ1luTGF3OVFTb01kZkNGQnJyWFZLeUFrRGhsdHRYRjVsMzh2T0NVbG45RFhFUXI4V3RrRlBhT1ZBaThsSEw5YVNLOWJsMmJDNTg0V1VGT011TzcxeDYtcFU4RDRBZXkxXzFnRENNQ2l1M2t6Y2FCcTEyd3YyeWQtWW9p?oc=5) · McGuireWoods
+  - [Noise from Vineland data center is ‘pervasive and inescapable,’ new lawsuit says - New Jersey Monitor](https://news.google.com/rss/articles/CBMieEFVX3lxTE04V3hyVW50UFFEZ1hkQjdaS3JkclNGbDlIVkc2dDZwRkJGd0psY1gzMC10SFRCVU5NNi1mNHBNM2RxUDg4b1ZEN2s2eEN5VFBtaGFfbGU1NU5wcGY3MVZ1elViYWlBdlRmX3hySFVqMHZkV1N5MkRfMA?oc=5) · New Jersey Monitor
+  - [A Water-Hungry Data Center Could Threaten Utah’s Great Salt Lake - Earthjustice](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGREMjNLc2s0YmdQci1NVnlFNFZhWF9YRVBDcEx5ZXpJdm5XcEU2MWZqeVRnN2NVaEZvdmpWZUJhYndodUx2NDExSDJnRVk5dHd1U3dJMVp3cjFHRTA0UGY4TElLdzVNUVYzOXJFZTlWRG0tc1BMSEd6Tm1objl6UFBaLUpTRDdUckJIV2U5eWJ5RDRramRranVFTUd2SVVx?oc=5) · Earthjustice
 <!-- 자동 갱신 끝 -->
