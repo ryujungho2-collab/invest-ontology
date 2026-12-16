@@ -289,12 +289,12 @@
    "type": "산업",
    "props": {
     "설명": "분쟁과 각국 국방비 증액의 수혜 산업.",
-    "관심도": 1.0474422778820267,
+    "관심도": 0.9235825314581791,
     "수준": "보통",
     "헤드라인": [
      "IDF reveals next Hezbollah war will be flooded with drones, robots in warfare - The Jerusalem Post",
-     "East African nation becomes first foreign operator of China’s advanced combat drones after announcing acquisition of 12 Russian fighter jets - Business Insider Africa",
-     "Aston Martin axes sponsor building drones for Israeli military - Field Level Media"
+     "House again fails to advance crucial defense spending bill - ABC News - Breaking News, Latest News and Videos",
+     "Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters"
     ]
    }
   },
@@ -310,11 +310,11 @@
    "type": "요인",
    "props": {
     "설명": "비트코인·스테이블코인. 유동성과 위험선호를 보여주는 고변동 자산.",
-    "관심도": 1.048428846482653,
+    "관심도": 1.029357858616523,
     "수준": "보통",
     "헤드라인": [
-     "Breaking bitcoin: Why the original cryptocurrency lost half its value in a year - CNN",
-     "Bitcoin Falls Back Below $45,000 as Risk Appetite Falters - Bloomberg",
+     "Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd - The Washington Post",
+     "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks - CoinDesk",
      "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment - WSJ"
     ]
    }
@@ -512,12 +512,12 @@
    "id": "무역·관세",
    "type": "이슈",
    "props": {
-    "관심도": 0.7760886369492398,
+    "관심도": 0.7846925506223295,
     "수준": "감소",
     "헤드라인": [
-     "Vietnam and India dodge 35% and 25% Trump tariffs by pledging billions for Boeing jets, U.S. chips, and defense gear - Fortune",
-     "WATCH: U.S. and Vietnam sign trade deal that ends nearly all tariffs on American goods - PBS",
-     "Midterms Change the Makeup of Congress, But Not Tariffs - Institute for Supply Management (ISM)"
+     "Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers - Reuters",
+     "Opinion | Trump tariffs merely rerouted US dependence on China - South China Morning Post",
+     "Vietnam and India dodge 35% and 25% Trump tariffs by pledging billions for Boeing jets, U.S. chips, and defense gear - Fortune"
     ]
    }
   },
@@ -525,12 +525,12 @@
    "id": "분쟁·전쟁",
    "type": "이슈",
    "props": {
-    "관심도": 0.8161139264866252,
+    "관심도": 0.8051903665481158,
     "수준": "보통",
     "헤드라인": [
-     "Howard Buffett Funds Restoration of Ukrainian Government Building Hit by Russian Missile - UNITED24 Media",
-     "Taiwan Warns Rooftop Navigation Stations Could Aid Chinese Missile Strikes: Report - The Defense Post",
-     "Russia and Ukraine agree to Christmas ceasefires - Aleteia EN"
+     "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts - Reuters",
+     "At Least 7 Killed In Russian Ballistic Missile Strike On Kyiv Amid Major POW Swap - Radio Free Europe/Radio Liberty",
+     "Russian missile attack kills seven in Kyiv, Zelenskyy says Moscow hurting peace efforts - NBC News"
     ]
    }
   },
@@ -538,12 +538,12 @@
    "id": "중동·에너지",
    "type": "이슈",
    "props": {
-    "관심도": 0.590165035716685,
+    "관심도": 0.5812344936470942,
     "수준": "감소",
     "헤드라인": [
-     "The 12 Hours of Terror on a Tanker Struck in the Strait of Hormuz - WSJ",
-     "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist - EnergyNow.com",
-     "Three vessels struck in Strait of Hormuz as two seafarers remain missing - Lloyd's List"
+     "On the Strait of Hormuz, Oman Becomes Iran’s Sanctions Loophole - Inkstick Media",
+     "Tanker catches fire after striking naval mine in Strait of Hormuz - Anadolu Ajansı",
+     "Tanker Catches Fire in Strait of Hormuz - Tasnim"
     ]
    }
   },
@@ -551,12 +551,12 @@
    "id": "중앙은행·금리",
    "type": "이슈",
    "props": {
-    "관심도": 1.648346427836206,
+    "관심도": 1.641689904147509,
     "수준": "급증",
     "헤드라인": [
-     "Introductory remarks by Vice Chair for Supervision Bowman at the Financial Stability Board virtual outreach event on the consultation report for regulatory and supervisory modernisation - Federal Reserve (.gov)",
-     "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh - WSJ",
-     "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now - CNBC"
+     "Gold slips on Fed rate-hike bets - Reuters",
+     "Gold Falls as Data Firms Fed Rate-Hike Case - WSJ",
+     "Introductory remarks by Vice Chair for Supervision Bowman at the Financial Stability Board virtual outreach event on the consultation report for regulatory and supervisory modernisation - Federal Reserve (.gov)"
     ]
    }
   },
@@ -564,12 +564,12 @@
    "id": "인플레이션",
    "type": "이슈",
    "props": {
-    "관심도": 0.9491799325670626,
+    "관심도": 0.9487921205621719,
     "수준": "보통",
     "헤드라인": [
-     "Gold pares gains as inflation fears keep Fed hike bets alive - Reuters",
-     "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance",
-     "Wholesale Inflation Dips 0.1% in November as Falling Fuel Costs Give Businesses a Break - Barron's"
+     "UK inflation holds at 3.6% despite pressure from fuel and energy prices - The Guardian",
+     "U.K. Inflation Holds Steady as BOE Officials Decide on Key Rate - WSJ",
+     "The Breadth of Core Inflation and the Pace of Disinflation - Atlanta Federal Reserve Bank"
     ]
    }
   },
@@ -577,12 +577,12 @@
    "id": "AI·기술",
    "type": "이슈",
    "props": {
-    "관심도": 0.8339125654453784,
+    "관심도": 0.8313781579408649,
     "수준": "보통",
     "헤드라인": [
-     "State Data Center Electricity Taxes Could Circuit $13.6 Billion Back to Communities - Institute on Taxation and Economic Policy",
-     "Data center bans can raise power bills and CO2 emissions - Phys.org",
-     "On Record: Artificial Intelligence in Scientific Presentations - TCTMD.com"
+     "Artificial intelligence shifts college computer science options - VTDigger",
+     "Ohio lawmakers want to trade data center tax breaks for property tax relief - Ohio Capital Journal",
+     "Data center worker influx squeezes West Texas housing market - Marketplace.org"
     ]
    }
   },
@@ -590,12 +590,12 @@
    "id": "반도체 공급망",
    "type": "이슈",
    "props": {
-    "관심도": 0.8135020937655894,
-    "수준": "보통",
+    "관심도": 0.3569205835507381,
+    "수준": "감소",
     "헤드라인": [
-     "Navitas Semiconductor Corporation Enters into Long-Term Wafer Supply, Capacity and Supply Chain Creation Agreement - Nasdaq",
-     "Billionaire Philippe Laffont Made Taiwan Semiconductor His #1 Holding and I’m Following - 24/7 Wall St.",
-     "Lam Research Teams Up with Arizona State University to Prepare Future Semiconductor Engineers for the AI Era - Yahoo Finance"
+     "TSMC picks Texas for new $22.6 billion chip campus, governor says - Reuters",
+     "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas - Bloomberg.com",
+     "Gov. Abbott announces TSMC has selected Brazos County; commissioners approve agreement to negotiate - KBTX News 3"
     ]
    }
   },
@@ -603,12 +603,12 @@
    "id": "대만·중국 긴장",
    "type": "이슈",
    "props": {
-    "관심도": 1.1981091979640708,
+    "관심도": 1.262475608821501,
     "수준": "증가",
     "헤드라인": [
-     "As Nvidia chips grew in strength, China's military emerged as an eager buyer, records show - CBS News",
-     "US Satellite Firm Denies China Military Link After Taiwan Claims - Bloomberg",
-     "Six U.S. Coast Guard cutters shift from Gulf to South China Sea - The Defence Blog"
+     "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint - USNI News",
+     "China's military sought Nvidia AI chips for over 300 projects, records show - CBS News",
+     "PLZ-10 Mortar Howitzers Fire in Training - China Military Online"
     ]
    }
   },
@@ -616,12 +616,12 @@
    "id": "금융 불안",
    "type": "이슈",
    "props": {
-    "관심도": 1.137798244264606,
-    "수준": "보통",
+    "관심도": 1.1944659578962191,
+    "수준": "증가",
     "헤드라인": [
-     "Chamath Palihapitiya, Trump’s ex-AI Czar David Sacks Warn of AI Debt Crisis as SoftBank Credit Swaps Go ‘ - Benzinga",
-     "‘This Is Not WallStreetBets’: Chamath Palihapitiya, Trump’s ex-AI Czar David Sacks Warn of AI Debt Crisis as SoftBank Credit Swaps Go ‘Parabolic’ - TradingView",
-     "BofA Says EU Chip Stocks Price In a Downturn, Not an AI Credit Crunch - BigGo Finance"
+     "New Book Provides First-Hand Account of Puerto Rico Debt Crisis • News & Events - Penn Carey Law School",
+     "Global debt crisis haunts housing recovery from Washington to Wall Street - Scotsman Guide",
+     "Can the European Central Bank Rescue France from a Debt Crisis? Growing Political Risks Complicate Its Options - Modern Diplomacy"
     ]
    }
   },
@@ -629,12 +629,12 @@
    "id": "선거·정치",
    "type": "이슈",
    "props": {
-    "관심도": 1.5848773003584113,
-    "수준": "급증",
+    "관심도": 1.2808713086413726,
+    "수준": "증가",
     "헤드라인": [
-     "Election resilience depends on preparation, trust and continued engagement, says Carter-Baker Commission - Rice University",
-     "Waukesha County voters to elect new county executive in special election Tuesday - WISN",
-     "Waukesha County voters to choose next county executive in special election Tuesday - TMJ4 News"
+     "Israel’s 2026 Election: What to Know About Gadi Eisenkot’s New Government - American Jewish Committee",
+     "How will judges reach a decision in Philippine VP Duterte's impeachment trial? - Reuters",
+     "LIVE RESULTS: Arkansas state Senate District 18 special election - Arkansas Advocate"
     ]
    }
   },
@@ -642,12 +642,12 @@
    "id": "보건·팬데믹",
    "type": "이슈",
    "props": {
-    "관심도": 0.7950780441864415,
-    "수준": "감소",
+    "관심도": 0.8299372713743273,
+    "수준": "보통",
     "헤드라인": [
-     "Pandemic lessons help shock-proof Europe’s critical infrastructure | SUNRISE Project | Results in Brief | HORIZON - CORDIS",
-     "Cal State student enrollment rises for third consecutive year, nears pre-pandemic levels - Los Angeles Times",
-     "FDA Has a 44-Person E. coli O145:H28 Outbreak With No Food Named. Massachusetts Has a Tufts E. coli Outbreak With Romaine Named and Sequencing That Reaches Other States. They May Well Be the Same Outbreak, Somebody Knows the Serotype, a - Marler Blog"
+     "Outbreak in Pennsylvania - PBS",
+     "Anthrax outbreak: Five die in Kenya after eating infected hippo meat - BBC",
+     "Whooping cough outbreak sickens 30 across 3 Delaware County schools - NBC10 Philadelphia"
     ]
    }
   },
@@ -655,12 +655,12 @@
    "id": "기후·재해",
    "type": "이슈",
    "props": {
-    "관심도": 0.9015088013411567,
+    "관심도": 0.8976682294225394,
     "수준": "보통",
     "헤드라인": [
-     "Thousands face freezing temperatures after deadly earthquake devastates villages in northwest China - ABC News - Breaking News, Latest News and Videos",
-     "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search - AP News",
-     "China earthquake kills at least 62: Why Gansu region is so vulnerable - Al Jazeera"
+     "Why Europe’s protected areas are increasingly at risk of wildfire - The Guardian",
+     "Earthquake reported in central Colorado early Tuesday morning - Denver7",
+     "Did you feel it? Magnitude 3.7 earthquake rattles just off the Kona Coast - Big Island Now"
     ]
    }
   },
@@ -668,12 +668,12 @@
    "id": "에너지 전환·전력",
    "type": "이슈",
    "props": {
-    "관심도": 0.9258715287001655,
+    "관심도": 0.9175049013479851,
     "수준": "보통",
     "헤드라인": [
-     "Nuclear power in Korea’s evolving electricity system and market - CEPS",
-     "51 Russian Workers Reported Dead at Rosatom’s Nuclear Power Plant Project in Bangladesh - UNITED24 Media",
-     "Why a solar developer sees nuclear power in Pennsylvania's future - Erie Times-News"
+     "Recap & Recordings: Future of Space Nuclear Power Forum - Space Commerce (.gov)",
+     "CGN connects unit 2 at its San'ao nuclear power plant in China (1.2 GW) - Enerdata",
+     "Can small modular reactors overcome setbacks and revive nuclear power? - Canary Media"
     ]
    }
   },
@@ -681,12 +681,12 @@
    "id": "제재·탈달러",
    "type": "이슈",
    "props": {
-    "관심도": 1.0761015987496825,
+    "관심도": 1.009167952028561,
     "수준": "보통",
     "헤드라인": [
      "Foreign Affairs Council: Press remarks by High Representative Kaja Kallas upon arrival - EEAS",
-     "How Farming and Food Spiraled Into Free Fall in Cuba - The New York Times",
-     "Wider Europe Briefing: More EU Sanctions On Russia, And Brussels Looks To Target Organized Crime - Radio Free Europe/Radio Liberty"
+     "Remarks at UNSC Briefing and Consultations on UNSMIL/Libya Sanctions - United States Mission to the United Nations (.gov)",
+     "On the Strait of Hormuz, Oman Becomes Iran’s Sanctions Loophole - Inkstick Media"
     ]
    }
   },
@@ -694,12 +694,12 @@
    "id": "러시아·우크라이나",
    "type": "이슈",
    "props": {
-    "관심도": 0.9416492065124297,
+    "관심도": 0.9568927089380879,
     "수준": "보통",
     "헤드라인": [
-     "Western leaders confront Putin over Ukraine war at Trump’s G20 summit - CNBC",
-     "Russia and Ukraine to conduct the biggest prisoner swap of the war - CNN",
-     "Ukraine and Russia begin largest prisoner swap of the war in U.S.-brokered deal - NBC News"
+     "Exclusive: Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine - CNN",
+     "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war - Reuters",
+     "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine - Al Jazeera"
     ]
    }
   },
@@ -707,12 +707,12 @@
    "id": "한반도·북한",
    "type": "이슈",
    "props": {
-    "관심도": 0.47546455901660845,
+    "관심도": 0.6267958666131312,
     "수준": "감소",
     "헤드라인": [
-     "North Korea performs ballistic missile tests for 2nd consecutive day - ABC News - Breaking News, Latest News and Videos",
-     "North Korea warns Japan's missile deployments will become targets for its strategic weapons - Reuters",
-     "North Korea plans to revise nuclear buildup goals, warns Japan is target - The Jerusalem Post"
+     "North Korea launches suspected missile toward Yellow Sea - Stars and Stripes",
+     "North Korea fires at least one ballistic missile: Seoul military - Yahoo",
+     "North Korea Fires Short-Range Ballistic Missiles Into West Sea - 조선일보"
     ]
    }
   },
@@ -720,12 +720,12 @@
    "id": "달러·환율",
    "type": "이슈",
    "props": {
-    "관심도": 0.9434029865626489,
+    "관심도": 0.9611032531824611,
     "수준": "보통",
     "헤드라인": [
      "Dollar index Deadlocked Congress stimulus - Forex.com",
-     "US Dollar Index Price Forecast: Hits fresh 21-month highs near 106.00 amid bullish bias - FXStreet",
-     "BTC, XRP slide as Dollar Index nears 106, China's economy disappoints - CoinDesk"
+     "106.00: United States Dollar Index retakes this key level ahead of flash PMI data - FXStreet",
+     "‘King Dollar’ Returns as Dollar Index Hits 21-Month High - bloomingbit"
     ]
    }
   },
@@ -733,12 +733,12 @@
    "id": "일본·엔캐리",
    "type": "이슈",
    "props": {
-    "관심도": 0.8986856227895765,
+    "관심도": 0.95625049846252,
     "수준": "보통",
     "헤드라인": [
-     "Bank of Japan set to hike rates to 31-year high, signal more to come - Reuters",
-     "Why the Bank of Japan Is Raising Rates as Energy Inflation Takes Hold - www.stonex.com",
-     "Bank Of Japan Eyes A 31-Year High In Rates - Finimize"
+     "BOJ Poised to Deliver Third Rate Hike of Year as Focus Turns to 2027 Path - WSJ",
+     "Bank of Japan set to take rates to 31-year high - The Japan Times",
+     "Bank of Japan set to hike rates to 31-year high, signal more to come - Reuters"
     ]
    }
   },
@@ -746,12 +746,12 @@
    "id": "미국 부채·재정",
    "type": "이슈",
    "props": {
-    "관심도": 0.6998299085905982,
+    "관심도": 0.6978653530377669,
     "수준": "감소",
     "헤드라인": [
-     "U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data - WSJ",
-     "Industrial Cap Rates Shrugged Off Rising Treasury Yields Better Than Any Other Sector - Globest",
-     "10-year Treasury yield ticks higher after November core producer prices was higher than expected - CNBC"
+     "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand - CNBC",
+     "U.S. Treasury Yields Little Changed as Inflation Risks, Tech Concerns Prevail - WSJ",
+     "Euro futures rebound to 1.082 as Treasury yields move lower. - CME Group"
     ]
    }
   },
@@ -759,12 +759,12 @@
    "id": "부동산",
    "type": "이슈",
    "props": {
-    "관심도": 0.9753797279857043,
+    "관심도": 0.9307734177841556,
     "수준": "보통",
     "헤드라인": [
-     "Mortgage Rate History: 1970s To 2026 - Bankrate",
-     "Compare Today's Refinance Rates - Forbes",
-     "Mortgage Rates Today, Tuesday, December 15: Lower, But … - NerdWallet"
+     "Mortgage Rates Hold Almost Perfectly Steady - Mortgage News Daily",
+     "Mortgage rates today, Dec. 16, 2026: Rates seem to be slowly inching down - Fortune",
+     "Mortgage Rates Hold Above 7% as Home Sales Hit a 16-Year Low - Kiplinger"
     ]
    }
   },
@@ -772,12 +772,12 @@
    "id": "중국 경제",
    "type": "이슈",
    "props": {
-    "관심도": 1.195823885451598,
-    "수준": "증가",
+    "관심도": 1.1364823769686871,
+    "수준": "보통",
     "헤드라인": [
-     "China’s Economy Sputters Further, Leaving Exports as the Only Plus - WSJ",
-     "China's economy shows continued weakness in November as key economic indicators disappoint - CNBC",
-     "China’s Record Dollar Receipts Signal Source of Yuan Support - Bloomberg"
+     "Despite high-tech successes, China’s economy will struggle in 2027 - The Economist",
+     "China FAW Donates 5 Million Yuan in Cash and Supplies to Aid Earthquake-Stricken Huining, Gansu - Gasgoo",
+     "Hong Yuan Dumplings & Noodles Review - The UTD Mercury"
     ]
    }
   },
@@ -785,12 +785,12 @@
    "id": "핵심 광물",
    "type": "이슈",
    "props": {
-    "관심도": 0.8992102087827708,
+    "관심도": 0.9055744563094154,
     "수준": "보통",
     "헤드라인": [
-     "Rare Earths Americas CEO: trade deals can’t secure America’s rare earth future - Fortune",
-     "Trump signs law requiring federal safety standards for e-bike, scooter Li-ion batteries - FireRescue1",
-     "Malawi looks to rare earths exports to help ease dollar crunch - Kitco"
+     "I-10 shuts down in Arizona after semi carrying lithium batteries rolls over - 12News",
+     "China’s lithium bet: Will Ghana repeat the mistakes of gold? - The Africa Report",
+     "Simplified recycling of spent lithium-ion batteries via electro-quenching - Nature"
     ]
    }
   },
@@ -798,12 +798,12 @@
    "id": "식량·농산물",
    "type": "이슈",
    "props": {
-    "관심도": 0.8732881995029564,
+    "관심도": 0.8773332386503552,
     "수준": "보통",
     "헤드라인": [
-     "Wheat Facing Early Tuesday Pressure - Barchart.com",
-     "Wheat Prices Drop Despite Strong Acreage Projections While Soybean Crush Hits Record High - Oklahoma Farm Report",
-     "Opinion: Wheat dinged by US biofuels rule - World Grain"
+     "Black Sea Wheat Outlook 2027-28: Diverging Prospects - Argus Media",
+     "Wheat Gets a Tuesday Bounce - Barchart.com",
+     "Grain and Livestock End Lower Except for Wheat: What Drove the Risk Off Selling? - AgWeb"
     ]
    }
   },
@@ -811,12 +811,12 @@
    "id": "전기차·배터리",
    "type": "이슈",
    "props": {
-    "관심도": 0.7584836964246932,
+    "관심도": 0.7314527911700422,
     "수준": "감소",
     "헤드라인": [
-     "Electric Vehicle Charging Investments: Environmental Defense Fund Atlas Public Policy Releases Issue Brief - JD Supra",
-     "UK electric vehicle sales target to be cut by government - BBC",
-     "Electric vehicle range anxiety is disappearing - WAMC"
+     "New EV Firefighting Course: Tactical Considerations for Electric Vehicle Fire Response - Fire Engineering",
+     "Electric vehicle catches fire at charging station in South Philadelphia - 6abc Philadelphia",
+     "As temperatures decline, electric vehicle protection awareness should rise, experts say - KEYE"
     ]
    }
   },
@@ -824,12 +824,12 @@
    "id": "바이오·비만치료제",
    "type": "이슈",
    "props": {
-    "관심도": 1.0124004758854215,
+    "관심도": 0.9504344592415187,
     "수준": "보통",
     "헤드라인": [
-     "AstraZeneca Scoops Up Rhythm, Landing Rare Obesity Drug For $11.2 Billion - Investor's Business Daily",
-     "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm - Reuters",
-     "AstraZeneca to buy Rhythm and its rare obesity drug for $10.1B upfront - Endpoints News"
+     "Medicare’s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors - STAT",
+     "GLP-1 drug shown to be less effective in the 'real world' than in clinical trials - Medical Xpress",
+     "AstraZeneca Lands New Obesity Drug For $11.2 Billion - Investor's Business Daily"
     ]
    }
   },
@@ -837,12 +837,12 @@
    "id": "양자·로봇",
    "type": "이슈",
    "props": {
-    "관심도": 1.283967239143798,
+    "관심도": 1.2087483566192037,
     "수준": "증가",
     "헤드라인": [
-     "QMill Joins UK Quantum Computing Consortium FabriQ - The Quantum Insider",
-     "How Quantum Computing Could Improve Generative AI: What a New Drug-Discovery Study Reveals - D‑Wave Quantum",
-     "Microsoft, UNM to partner on quantum computing center - KOB 4"
+     "eleQtron establishes Scientific Advisory Board to Advance Scalable Quantum Computing - The Quantum Insider",
+     "Is Your Network Ready for Quantum Computing? - National Center for Supercomputing Applications (NCSA)",
+     "1 Reason IonQ Could Be the Best Quantum Computing Stock to Buy Before 2027 - The Motley Fool"
     ]
    }
   },
@@ -850,12 +850,12 @@
    "id": "사이버보안",
    "type": "이슈",
    "props": {
-    "관심도": 1.0587850143745203,
+    "관심도": 1.1113799540403957,
     "수준": "보통",
     "헤드라인": [
-     "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores - NPR",
-     "Spain's Redsys says November cyberattack may have affected 500,000 bank cards - Reuters",
-     "MetLife confirms data breach after November cyberattack - TechCrunch"
+     "Multiple ransomware groups hit Microsoft NemesIIS vulnerability - Cybersecurity Dive",
+     "Australia’s largest grocery store faces some empty shelves after cyberattack - NBC News",
+     "FBI investigating cyberattack on Omaha, Douglas County IT systems - Nebraska Public Media"
     ]
    }
   },
@@ -863,21 +863,25 @@
    "id": "고용·노동",
    "type": "이슈",
    "props": {
-    "관심도": 0.7977208738967334,
+    "관심도": 0.7444168734491315,
     "수준": "감소",
-    "헤드라인": []
+    "헤드라인": [
+     "NorCal Sutter nurses, health care workers to hold one-day strike on Dec. 22 - National Nurses United",
+     "University of Rochester workers set to strike after last-minute contract talks fail - 13WHAM-TV",
+     "Sutter Health nurses, healthcare workers at 15 facilities to strike next week - FOX40"
+    ]
    }
   },
   {
    "id": "빅테크 규제",
    "type": "이슈",
    "props": {
-    "관심도": 1.0676131896591592,
+    "관심도": 1.076980913823019,
     "수준": "보통",
     "헤드라인": [
-     "Third Circuit Affirms Denial Of New Trial On Group Boycott Claim, Finding Any Error In Foreclosure Instruction Harmless - Legal 500",
-     "Meta Hit With €275M French Antitrust Fine Over Ad Verification Rules — Watchdog Finds Discriminatory Treatment Of Adloox - Yahoo Finance",
-     "Chuck Schumer’s Retirement Could Be A Turning Point In The Fight Against Big Tech — Here’s Why - HuffPost"
+     "Ten defining Antitrust and Regulatory developments for Tech - White & Case LLP",
+     "Supreme Court Strikes Down NCAA Rule Prohibiting Student-Athletes From Receiving Education-Related Benefits - Legal 500",
+     "EU General Court backs Nvidia in Run:ai antitrust challenge, curbing below-threshold merger reviews - MLQ.ai"
     ]
    }
   },
@@ -885,12 +889,12 @@
    "id": "인구·고령화",
    "type": "이슈",
    "props": {
-    "관심도": 0.9122791441001509,
+    "관심도": 0.8895297709109966,
     "수준": "보통",
     "헤드라인": [
-     "Macau extends childcare subsidy to blended families to boost birth rate - Macau Business",
+     "York County man starts nonprofit to support caregivers after mother-in-law’s dementia diagnosis - WBTV",
      "‘It’s not an anomaly’: RPS enrollment down 2% as birth rate declines - The Richmonder",
-     "Tennessee's economy set to grow in 2027 despite wage and demographic challenges, economic report says - WBIR"
+     "France records more deaths than births in 2025 for 1st time since World War II - Anadolu Ajansı"
     ]
    }
   },
@@ -899,24 +903,11 @@
    "type": "사건",
    "props": {
     "날짜": "2026-12-14",
-    "관심도": 1.65,
+    "관심도": 1.64,
     "헤드라인": [
-     "Introductory remarks by Vice Chair for Supervision Bowman at the Financial Stability Board virtual outreach event on the consultation report for regulatory and supervisory modernisation - Federal Reserve (.gov)",
-     "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh - WSJ",
-     "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now - CNBC"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-14 선거·정치 급증",
-   "type": "사건",
-   "props": {
-    "날짜": "2026-12-14",
-    "관심도": 1.58,
-    "헤드라인": [
-     "Election resilience depends on preparation, trust and continued engagement, says Carter-Baker Commission - Rice University",
-     "Waukesha County voters to elect new county executive in special election Tuesday - WISN",
-     "Waukesha County voters to choose next county executive in special election Tuesday - TMJ4 News"
+     "Gold slips on Fed rate-hike bets - Reuters",
+     "Gold Falls as Data Firms Fed Rate-Hike Case - WSJ",
+     "Introductory remarks by Vice Chair for Supervision Bowman at the Financial Stability Board virtual outreach event on the consultation report for regulatory and supervisory modernisation - Federal Reserve (.gov)"
     ]
    }
   },
@@ -3576,11 +3567,6 @@
    "rel": "발생"
   },
   {
-   "source": "2026-12-14 선거·정치 급증",
-   "target": "선거·정치",
-   "rel": "발생"
-  },
-  {
    "source": "1950-06 한국전쟁 발발",
    "target": "한국",
    "rel": "배경"
@@ -4715,7 +4701,7 @@
  "paths": [
   {
    "theme": "중앙은행·금리",
-   "ratio": 1.648346427836206,
+   "ratio": 1.641689904147509,
    "level": "급증",
    "asset": "IEF",
    "hops": 2,
@@ -4723,7 +4709,7 @@
   },
   {
    "theme": "중앙은행·금리",
-   "ratio": 1.648346427836206,
+   "ratio": 1.641689904147509,
    "level": "급증",
    "asset": "BIL",
    "hops": 2,
@@ -4731,7 +4717,7 @@
   },
   {
    "theme": "중앙은행·금리",
-   "ratio": 1.648346427836206,
+   "ratio": 1.641689904147509,
    "level": "급증",
    "asset": "GLD",
    "hops": 2,
@@ -4739,47 +4725,31 @@
   },
   {
    "theme": "선거·정치",
-   "ratio": 1.5848773003584113,
-   "level": "급증",
+   "ratio": 1.2808713086413726,
+   "level": "증가",
    "asset": "IEF",
    "hops": 2,
    "text": "선거·정치 —영향→ 미국 ←노출— IEF"
   },
   {
    "theme": "선거·정치",
-   "ratio": 1.5848773003584113,
-   "level": "급증",
+   "ratio": 1.2808713086413726,
+   "level": "증가",
    "asset": "BIL",
    "hops": 2,
    "text": "선거·정치 —영향→ 미국 ←노출— BIL"
   },
   {
    "theme": "선거·정치",
-   "ratio": 1.5848773003584113,
-   "level": "급증",
+   "ratio": 1.2808713086413726,
+   "level": "증가",
    "asset": "GLD",
    "hops": 4,
    "text": "선거·정치 —영향→ 미국 ←소재— 연준 —결정→ 달러 ←노출— GLD"
   },
   {
-   "theme": "양자·로봇",
-   "ratio": 1.283967239143798,
-   "level": "증가",
-   "asset": "IEF",
-   "hops": 4,
-   "text": "양자·로봇 —영향→ 빅테크 ←산업— 엔비디아 —소재→ 미국 ←노출— IEF"
-  },
-  {
-   "theme": "양자·로봇",
-   "ratio": 1.283967239143798,
-   "level": "증가",
-   "asset": "BIL",
-   "hops": 4,
-   "text": "양자·로봇 —영향→ 빅테크 ←산업— 엔비디아 —소재→ 미국 ←노출— BIL"
-  },
-  {
    "theme": "대만·중국 긴장",
-   "ratio": 1.1981091979640708,
+   "ratio": 1.262475608821501,
    "level": "증가",
    "asset": "IEF",
    "hops": 4,
@@ -4787,63 +4757,79 @@
   },
   {
    "theme": "대만·중국 긴장",
-   "ratio": 1.1981091979640708,
+   "ratio": 1.262475608821501,
    "level": "증가",
    "asset": "BIL",
    "hops": 4,
    "text": "대만·중국 긴장 —영향→ 반도체 ←산업— 엔비디아 —소재→ 미국 ←노출— BIL"
   },
   {
+   "theme": "양자·로봇",
+   "ratio": 1.2087483566192037,
+   "level": "증가",
+   "asset": "IEF",
+   "hops": 4,
+   "text": "양자·로봇 —영향→ 빅테크 ←산업— 엔비디아 —소재→ 미국 ←노출— IEF"
+  },
+  {
+   "theme": "양자·로봇",
+   "ratio": 1.2087483566192037,
+   "level": "증가",
+   "asset": "BIL",
+   "hops": 4,
+   "text": "양자·로봇 —영향→ 빅테크 ←산업— 엔비디아 —소재→ 미국 ←노출— BIL"
+  },
+  {
    "theme": "금융 불안",
-   "ratio": 1.137798244264606,
-   "level": "보통",
+   "ratio": 1.1944659578962191,
+   "level": "증가",
    "asset": "IEF",
    "hops": 2,
    "text": "금융 불안 —영향→ 금리 ←노출— IEF"
   },
   {
    "theme": "금융 불안",
-   "ratio": 1.137798244264606,
-   "level": "보통",
+   "ratio": 1.1944659578962191,
+   "level": "증가",
    "asset": "BIL",
    "hops": 2,
    "text": "금융 불안 —영향→ 금리 ←노출— BIL"
   },
   {
    "theme": "금융 불안",
-   "ratio": 1.137798244264606,
-   "level": "보통",
+   "ratio": 1.1944659578962191,
+   "level": "증가",
    "asset": "GLD",
    "hops": 2,
    "text": "금융 불안 —영향→ 금 ←노출— GLD"
   },
   {
-   "theme": "제재·탈달러",
-   "ratio": 1.0761015987496825,
-   "level": "보통",
-   "asset": "GLD",
-   "hops": 2,
-   "text": "제재·탈달러 —영향→ 금 ←노출— GLD"
-  },
-  {
-   "theme": "제재·탈달러",
-   "ratio": 1.0761015987496825,
+   "theme": "사이버보안",
+   "ratio": 1.1113799540403957,
    "level": "보통",
    "asset": "IEF",
-   "hops": 4,
-   "text": "제재·탈달러 —영향→ 달러 ←결정— 연준 —결정→ 금리 ←노출— IEF"
+   "hops": 2,
+   "text": "사이버보안 —영향→ 미국 ←노출— IEF"
   },
   {
-   "theme": "제재·탈달러",
-   "ratio": 1.0761015987496825,
+   "theme": "사이버보안",
+   "ratio": 1.1113799540403957,
    "level": "보통",
    "asset": "BIL",
+   "hops": 2,
+   "text": "사이버보안 —영향→ 미국 ←노출— BIL"
+  },
+  {
+   "theme": "사이버보안",
+   "ratio": 1.1113799540403957,
+   "level": "보통",
+   "asset": "GLD",
    "hops": 4,
-   "text": "제재·탈달러 —영향→ 달러 ←결정— 연준 —결정→ 금리 ←노출— BIL"
+   "text": "사이버보안 —영향→ 미국 ←소재— 연준 —결정→ 달러 ←노출— GLD"
   },
   {
    "theme": "빅테크 규제",
-   "ratio": 1.0676131896591592,
+   "ratio": 1.076980913823019,
    "level": "보통",
    "asset": "IEF",
    "hops": 2,
@@ -4851,7 +4837,7 @@
   },
   {
    "theme": "빅테크 규제",
-   "ratio": 1.0676131896591592,
+   "ratio": 1.076980913823019,
    "level": "보통",
    "asset": "BIL",
    "hops": 2,
@@ -4859,7 +4845,7 @@
   },
   {
    "theme": "빅테크 규제",
-   "ratio": 1.0676131896591592,
+   "ratio": 1.076980913823019,
    "level": "보통",
    "asset": "GLD",
    "hops": 4,
