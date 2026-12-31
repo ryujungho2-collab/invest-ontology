@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "strategy": "광역 지수 레버리지 추세 (D안, 금 10%)",
  "targets": {
   "GLD": 0.1,
@@ -10,8 +10,8 @@
   "TQQQ": {
    "on": false,
    "base": "QQQ",
-   "gap": -0.012198797779522152,
-   "vol": 0.8379969391925173,
+   "gap": -0.018548323204090944,
+   "vol": 0.8372078315823741,
    "hold": {
     "BIL": 1.0
    }
@@ -19,8 +19,8 @@
   "UPRO": {
    "on": false,
    "base": "SPY",
-   "gap": 0.007270645992318192,
-   "vol": 0.6165865832431097,
+   "gap": 0.0035642812572722615,
+   "vol": 0.6166192526430041,
    "hold": {
     "BIL": 1.0
    }
@@ -29,9 +29,9 @@
  "macro": {
   "실업률": "4.0% (12개월 평균 4.23%, 2026-11)",
   "물가상승률": "3.7% 전년비 (2026-11)",
-  "장단기 금리차": "+0.22%p",
+  "장단기 금리차": "+0.23%p",
   "신용 스프레드": "1.57%p",
-  "WTI 유가": "$86.6 (1개월 -1.1%)",
+  "WTI 유가": "$80.9 (1개월 -3.0%)",
   "달러 지수": "125.4 (1개월 +1.1%)"
  },
  "flags": [],
@@ -43,7 +43,7 @@
  },
  "issues": {
   "무역·관세": {
-   "ratio": 0.6696726786907148,
+   "ratio": 0.6654131133045336,
    "level": "감소",
    "links": [
     "미국",
@@ -54,16 +54,11 @@
    "history": [
     "1930 스무트-홀리 관세"
    ],
-   "headlines": [
-    "Opinion | Trump’s good-cop, bad-cop opportunity - The Washington Post",
-    "US automakers have paid $103 billion in Trump tariffs. Car buyers footed the bill - The Independent",
-    "LePage talks tariffs, immigration ahead of being sworn into Congress - WGME",
-    "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1 - CNBC"
-   ]
+   "headlines": []
   },
   "분쟁·전쟁": {
-   "ratio": 1.0969872223288315,
-   "level": "보통",
+   "ratio": 1.2002869497638644,
+   "level": "증가",
    "links": [
     "중동",
     "러시아",
@@ -75,14 +70,14 @@
     "1973 1차 오일쇼크"
    ],
    "headlines": [
-    "Zelenskyy warns Russia planning significant New Year’s Eve missile attack - Al Jazeera",
-    "Russian missile attack hits Kyiv hours before New Year ceasefire - France 24",
-    "Russia and Ukraine to swap POWs as Kyiv warns of missile strike before ceasefire - South China Morning Post",
-    "Local police chief who escaped Cuba supports US missile strike on Havana - WHIO TV"
+    "Pope urges US, Cuba to put Cuban people's well-being first following missile strike - National Catholic Reporter",
+    "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana - The New York Times",
+    "One killed and dozens wounded in Houthi missile attack on Taiz, local authorities say - Middle East Eye",
+    "Ukraine hit by huge missile and drone attack shortly before start of ceasefire - The Guardian"
    ]
   },
   "중동·에너지": {
-   "ratio": 0.556503198294243,
+   "ratio": 0.5722040826996256,
    "level": "감소",
    "links": [
     "원유",
@@ -93,15 +88,15 @@
     "1979 2차 오일쇼크와 볼커"
    ],
    "headlines": [
-    "Iran warns Seoul over expanding naval operations near Strait of Hormuz - Al Jazeera",
-    "Iran says tanker catches fire after hitting mine in Strait of Hormuz | Daily Sabah - Daily Sabah",
-    "Brent Steady at $90 Amid Strait of Hormuz Tensions - Briefs Finance",
-    "Iran Says 3 Oil Tankers Struck Mines in Strait of Hormuz - ASHARQ AL-AWSAT English"
+    "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil - U.S. Energy Information Administration (EIA) (.gov)",
+    "Strike near Strait of Hormuz leaves vessel on fire - The Hill",
+    "Another ‘non-compliant’ oil tanker catches fire in Strait of Hormuz: Iranian navy - Anadolu Ajansı",
+    "Oil prices rise as trouble returns to the Strait of Hormuz - Yahoo Finance Singapore"
    ]
   },
   "중앙은행·금리": {
-   "ratio": 0.7585114730935272,
-   "level": "감소",
+   "ratio": 0.8327325485738217,
+   "level": "보통",
    "links": [
     "금리",
     "달러",
@@ -112,14 +107,14 @@
     "2022 인플레이션 긴축"
    ],
    "headlines": [
-    "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
-    "Key questions facing the Federal Reserve in 2027, from inflation to interest rates - CBS News",
-    "West Virginia American Water rate hike approved - WSAZ",
-    "Beyond Fed Expectations: What Drives Treasury Yields? - Federal Reserve Bank of St. Louis"
+    "Gold Drops as Fed Minutes Boost Rate Hike Expectations - WSJ",
+    "Federal Reserve meeting minutes point to more rate hikes - The Hill",
+    "Office of the People's Counsel pushes back on BGE's rate hike request - WBAL-TV",
+    "Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg.com"
    ]
   },
   "인플레이션": {
-   "ratio": 0.6858913591729418,
+   "ratio": 0.7032145967849535,
    "level": "감소",
    "links": [
     "금리",
@@ -131,15 +126,15 @@
     "2022 인플레이션 긴축"
    ],
    "headlines": [
-    "Will inflation come down in 2027? Why Americans and Wall Street don't agree: Chart of the Day - Yahoo Finance",
-    "Record-high gas prices, AI and inflation: the 2026 US economy in six charts - The Guardian",
-    "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com",
-    "Year-on-Year Core PCE Inflation vs. 2% - Econbrowser"
+    "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
+    "Fed worries businesses are getting comfortable raising prices - Axios",
+    "FCC Increases Amateur Application Fees for Inflation - ARRL",
+    "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive - Reuters"
    ]
   },
   "AI·기술": {
-   "ratio": 0.8343319441016396,
-   "level": "보통",
+   "ratio": 0.7817738256859244,
+   "level": "감소",
    "links": [
     "빅테크",
     "반도체",
@@ -150,14 +145,14 @@
     "2000 닷컴 붕괴"
    ],
    "headlines": [
-    "Data Center Moratoriums (2026) — Which States Are Restricting Data Centers? - Electric Choice",
-    "Housing construction is flashing a warning sign. The AI data center construction boom is drowning it out - ResiClub",
-    "New Florida Governor Expresses Conditional Support for Data Center Development - Engineering News-Record",
-    "Inside the race to track America’s most powerful AI chips - NBC News"
+    "A new state law appears to halt a controversial data center in Massena, for now - NCPR: North Country Public Radio",
+    "How Big Is Texas’ Data-Center Plan? We’ll Show You - WSJ",
+    "New Mexico Supreme Court grants halt on Lea County data center deal - Source New Mexico",
+    "My Favorite Story of the Year: Catholics in the Age of Artificial Intelligence - National Catholic Register"
    ]
   },
   "반도체 공급망": {
-   "ratio": 0.7152081157791584,
+   "ratio": 0.21078973029181858,
    "level": "감소",
    "links": [
     "반도체",
@@ -166,14 +161,14 @@
    ],
    "history": [],
    "headlines": [
-    "Germany is betting billions on semiconductors in a region once known for shuttered factories - www.marketplace.org",
-    "Record TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027 - Fortune",
-    "Should You Buy Taiwan Semiconductor Stock Before Jan. 14? - The Motley Fool",
-    "Should You Buy Taiwan Semiconductor Stock Before Jan. 14? - Nasdaq"
+    "GCU, TSMC expand semiconductor workforce training - The Foothills Focus",
+    "What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Higher Chip Prices? - Yahoo Finance Singapore",
+    "TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway - 24/7 Wall St.",
+    "TSMC shares slightly up as holidays draw in - Taipei Times"
    ]
   },
   "대만·중국 긴장": {
-   "ratio": 0.8570304105549864,
+   "ratio": 0.914327470118482,
    "level": "보통",
    "links": [
     "대만",
@@ -182,14 +177,14 @@
    ],
    "history": [],
    "headlines": [
-    "China’s military build-up raises crisis risk with US and allies, Pentagon warns - South China Morning Post",
-    "The South China Sea cauldron threatens to boil over - Defense News",
-    "Pentagon Says China’s Military Skills Advance Amid Taiwan Fears - Bloomberg.com",
-    "U.S. Department of Defense/War Annual Reports to Congress on China’s Military Power—2000 to 2026—Download Complete Set + Read Highlights Here - Andrew S. Erickson"
+    "China's military muscle, Japan's currency crunch and Russia's Asian outreach: 2027 preview - Breaking Defense",
+    "US Says China’s Military Sought DeepSeek, Alibaba AI Models in 2025 - The Defense Post",
+    "Pentagon report lays out Chinese advancements in military aircraft and space systems - DefenseScoop",
+    "\"International Disputes in the South China Sea\" - by CWP alum Cheng-Chwee Kuik | - Columbia-Harvard China and the World Program"
    ]
   },
   "금융 불안": {
-   "ratio": 2.4136534248611023,
+   "ratio": 2.3071597489543727,
    "level": "급증",
    "links": [
     "금리",
@@ -200,14 +195,14 @@
     "2008 글로벌 금융위기"
    ],
    "headlines": [
-    "The Global Debt Crisis Is Just Around the Bend - Robin J Brooks | Substack",
-    "Mark Valek: The Sovereign Debt Crisis Is Just Beginning - Bitcoin Magazine",
-    "🇬🇷 16 years after the debt crisis, Greece runs a surplus - www.theangryoptimist.org",
-    "FT: New European Central Bank Chief to Face Risk of EU Debt Crisis in February - اسلام تايمز"
+    "A U.S. Debt Crisis Isn’t Coming—It’s Here - The Atlantic",
+    "US debt crisis may be only way to force fiscal reform, warns senator - Financial Times",
+    "Debt crisis: America's biggest bill isn't its military anymore – how the US is spending over $1 trillion j - The Economic Times",
+    "Ray Dalio Debt Crisis Warning Focuses on Why Investors Should Ditch Market Timing and Hedge With Gold - Crowdfund Insider"
    ]
   },
   "선거·정치": {
-   "ratio": 0.37362144008675857,
+   "ratio": 0.31017741092672735,
    "level": "감소",
    "links": [
     "미국",
@@ -215,14 +210,14 @@
    ],
    "history": [],
    "headlines": [
-    "House Judiciary Democrat: Trump ‘trying to provoke’ impeachment over Cuba strikes - The Hill",
-    "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race - NPR",
-    "The $1,000 Trump Account Election Gets Its Final Rules: T.D. 10062 and New Treas. Reg. § 301.6434-1 - Current Federal Tax Developments",
-    "My adventure as a Ventura County election worker | Your Turn - Fresno Bee"
+    "Candidate lawsuits across Miami-Dade and Florida spark new election bill - Miami Herald",
+    "Entire Nebraska Elections Division resigns ahead of incoming SOS Scott Petersen tenure - Nebraska Examiner",
+    "Chicago Mayor Brandon Johnson's name to appear on ballot in February 2027 election despite challenges to signatures - ABC7 Chicago",
+    "Texas 2026 live midterm election results - ABC7 New York"
    ]
   },
   "보건·팬데믹": {
-   "ratio": 0.8842171680959073,
+   "ratio": 0.9080472363676204,
    "level": "보통",
    "links": [
     "미국",
@@ -232,14 +227,14 @@
     "2020 코로나 폭락"
    ],
    "headlines": [
-    "Wisconsin's measles outbreak continues to surge; more 3,000 cases now reported this year - MPR News",
-    "Ebola Outbreak Passes 14,000 Cases as DRC Deaths Top 7100 - Contagion Live",
-    "Ebola Outbreak, DRC and Region, Situation Report #16 (December 29, 2026) - ReliefWeb",
-    "France loses bird flu-free status with new farm outbreak - Reuters"
+    "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo - UN News",
+    "Third infant dies of measles in Indiana, outbreak deaths now four - WFYI",
+    "The perils of hosting a party in a 'flaking epidemic' - WBUR",
+    "Wisconsin measles outbreak surpasses 3K cases, highest in US - FOX 9 Minneapolis-St. Paul"
    ]
   },
   "기후·재해": {
-   "ratio": 0.6402954112875056,
+   "ratio": 0.6094953410041691,
    "level": "감소",
    "links": [
     "원유",
@@ -247,14 +242,14 @@
    ],
    "history": [],
    "headlines": [
-    "3.1 magnitude earthquake strikes off the coast near Redondo Beach - NBC Los Angeles",
-    "Mayor Alameda says Kona wildfire about 20 to 30% contained, but homes no longer directly threatened - Big Island Now",
-    "Governor Ivey Reminds Alabamians of SBA Disaster Assistance for Counties Impacted by Hurricane Isaias - Alabama Governor's Office (.gov)",
-    "Wildfire in the state of Oregon is getting worse - The Nugget Newspaper"
+    "Magnitude 3.1 earthquake rattles Tennessee along New Madrid Seismic Zone, an area with a seismic history - FOX Weather",
+    "Greetings from Iraq's central marshes, where water is returning after drought - NPR",
+    "Memphis Prepares for Conference Opener Against the Tulsa Golden Hurricane - University of Memphis Athletics",
+    "Hawaii wildfire forces hundreds to evacuate before orders are lifted - Scripps News"
    ]
   },
   "에너지 전환·전력": {
-   "ratio": 0.6404886813923849,
+   "ratio": 0.6383972816083817,
    "level": "감소",
    "links": [
     "구리",
@@ -262,14 +257,14 @@
    ],
    "history": [],
    "headlines": [
-    "How Trump and AI Data Centers Are Boosting Nuclear Power - EnergyNow.com",
-    "How a Major Turbine Overhaul Helps Keep California’s Power Grid Reliable - Energized by Edison",
-    "Russia Begins Physical Startup Of Turkey’s First Nuclear Power Plant - NucNet",
-    "Study: New Nuclear Power Plants in Switzerland “Not Bankable” - Renewable Energy Industry"
+    "Is NC's power grid at risk this winter? What the DOE orders mean - The Asheville Citizen Times",
+    "Nuclear Power Alone Won’t Solve Taiwan’s Energy Security Woes - The Diplomat – Asia-Pacific Current Affairs Magazine",
+    "Once Taboo, Nuclear Power Gains Unfamiliar Allies: Democratic Governors - The New York Times",
+    "Power Grid Emergency Hits 5 US States as Officials Warn of Potential Blackouts - Clarin.com"
    ]
   },
   "제재·탈달러": {
-   "ratio": 0.9238940374191291,
+   "ratio": 0.8951569712580653,
    "level": "보통",
    "links": [
     "러시아",
@@ -279,10 +274,15 @@
    "history": [
     "1971 닉슨 쇼크"
    ],
-   "headlines": []
+   "headlines": [
+    "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran - WSJ",
+    "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs - CBC",
+    "Will Switzerland adopt EU sanctions against Russian sport? - Howl.Link",
+    "Kyrgyzstan Targets Sanctions Evasion With Company Closures and Tighter Cryptocurrency Controls - UNITED24 Media"
+   ]
   },
   "러시아·우크라이나": {
-   "ratio": 0.9232926258464565,
+   "ratio": 0.932378338555714,
    "level": "보통",
    "links": [
     "러시아",
@@ -293,10 +293,15 @@
    "history": [
     "2022 인플레이션 긴축"
    ],
-   "headlines": []
+   "headlines": [
+    "Russia-Ukraine ceasefire begins after deadly attacks, prisoner swap - Al Jazeera",
+    "Trump says he spoke to Putin and has a 'strong feeling' the Russian leader wants to end Ukraine war - DW.com",
+    "Trump says he has a 'strong feeling' Putin wants to end war as Russia and Ukraine swap prisoners - ABC News - Breaking News, Latest News and Videos",
+    "Ukraine war briefing: Russian airstrikes hit Kyiv ahead of New Year ceasefire - The Guardian"
+   ]
   },
   "한반도·북한": {
-   "ratio": 0.4871862546294318,
+   "ratio": 0.5054076596548086,
    "level": "감소",
    "links": [
     "북한",
@@ -304,14 +309,14 @@
    ],
    "history": [],
    "headlines": [
-    "Report to Congress on U.S.-North Korea Relations - USNI News",
-    "North Korea's Kim calls US strike on Cuba 'barbaric' but he has 'good feelings' toward Trump - Reuters",
-    "North Korea's Kim says he has 'good feelings' towards Trump, state media reports - New Hampshire Union Leader",
-    "North Korea’s Kim says he has ‘good feelings’ towards Trump, state media reports - South China Morning Post"
+    "Kim Jong Un Says US Strikes On Cuba Justify North Korea's Nuclear Buildup. Two Missile Units To Go On Alert In January. - International Business Times",
+    "More missiles than ever, and zero Trump talks: North Korea’s 2026 in numbers - NK News",
+    "After Cuba, what does North Korea’s nuclear ‘renewal’ mean? - South China Morning Post",
+    "North Korea’s ICBM Arsenal: From Hwasong-14 to 2027 Combat Units - ClashReport"
    ]
   },
   "달러·환율": {
-   "ratio": 0.8632921520778976,
+   "ratio": 0.8368405081134347,
    "level": "보통",
    "links": [
     "달러",
@@ -322,13 +327,13 @@
    ],
    "headlines": [
     "U.S. Dollar Index Prices In a Hawkish Fed and the Euro Absorbs It - www.stonex.com",
-    "US Dollar Index Price Forecast: Consolidates recent gains with broader uptrend intact - FXStreet",
-    "Dollar index Jobless claims on the upside - Forex.com",
-    "Dollar Index (DXY): Calling The Rally From The Equal Legs Area - Howl.Link"
+    "US Dollar Index (DXY) sits near 21-month peak, around 106.80 ahead of FOMC Minutes - FXStreet",
+    "Dollar Index Hits 106.95 on Fed's Hawkish Minutes…Won-Dollar Exchange Rate Fluctuates in Upper 1,330s - BigGo Finance",
+    "Brent crude tumbles 4.78% to $85.10 as Treasury yields slip across the curve - CEO Economy"
    ]
   },
   "일본·엔캐리": {
-   "ratio": 1.0006293266205162,
+   "ratio": 0.9192947745399721,
    "level": "보통",
    "links": [
     "일본",
@@ -338,15 +343,10 @@
    "history": [
     "1990 일본 버블 붕괴"
    ],
-   "headlines": [
-    "Bank of Japan debated inflationary impact of weak yen, December summary shows - Reuters",
-    "Bank Of Japan’s Kevin Warsh Problem Will Only Get Worse - Forbes",
-    "Stock Market Update: Asian Stocks Rally as Bank of Japan Raises Rates to 1.5% - InsuranceNewsNet",
-    "Bank of Japan Summary Shows How a Weak Yen Shaped the Rate Debate. - CEOWORLD magazine"
-   ]
+   "headlines": []
   },
   "미국 부채·재정": {
-   "ratio": 0.6911367627562176,
+   "ratio": 0.7064571904583011,
    "level": "감소",
    "links": [
     "미국",
@@ -358,14 +358,14 @@
     "1971 닉슨 쇼크"
    ],
    "headlines": [
+    "A U.S. Debt Crisis Isn’t Coming—It’s Here - The Atlantic",
+    "Short-term Treasury yields inch lower as investors assess Fed minutes - CNBC",
     "Beyond Fed Expectations: What Drives Treasury Yields? - Federal Reserve Bank of St. Louis",
-    "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading - WSJ",
-    "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com",
-    "Stocks Drop as Treasury Yields Rise: Stock Market Today - Kiplinger"
+    "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com"
    ]
   },
   "부동산": {
-   "ratio": 0.9344561688311689,
+   "ratio": 0.9614668337114414,
    "level": "보통",
    "links": [
     "금리",
@@ -377,14 +377,14 @@
     "1990 일본 버블 붕괴"
    ],
    "headlines": [
-    "Compare Today's Mortgage Rates - Forbes",
-    "Mortgage Rates Move Modestly Higher - Mortgage News Daily",
-    "Today's Mortgage Rates: December 29, 2026 - MONEY",
-    "Today’s Refinance Mortgage Rates | Rates Chart - NerdWallet"
+    "Florida buyers face mortgage rates near or above 7% in 2027 - Spectrum News 13",
+    "Current Colorado Mortgage And Refinance Rates - Forbes",
+    "Demand for starter homes weakened as mortgage rates surged - RealEstateNews.com",
+    "The 3% mortgage era is long gone, but it's still haunting the 2027 housing market - Yahoo Finance"
    ]
   },
   "암호화폐": {
-   "ratio": 0.7393226124810329,
+   "ratio": 0.7395637061254007,
    "level": "감소",
    "links": [
     "암호화폐",
@@ -392,15 +392,15 @@
    ],
    "history": [],
    "headlines": [
-    "Bitcoin's 45% crash may be masking an even bigger threat to crypto - Yahoo Finance",
-    "Kazakhstan channels locally mined Bitcoin into state crypto reserve - Qazinform",
-    "Satoshi Reemergence Risk Hangs Over Beleaguered Bitcoin - Bloomberg.com",
-    "Banks Top Hedge Funds in Bitcoin ETFs, But Will They Stay? - ETF Database"
+    "Bitcoin Is Almost 18. It’s Having a Midlife Crisis. - WSJ",
+    "Bitcoin Reclaims $50,000 on Signs of Consensus on New Security - Bloomberg.com",
+    "Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair' - Yahoo Finance",
+    "South Korea blocks Naver's $11 billion takeover of crypto exchange operator - Reuters"
    ]
   },
   "중국 경제": {
-   "ratio": 0.7554321297619154,
-   "level": "감소",
+   "ratio": 0.9506144297629423,
+   "level": "보통",
    "links": [
     "중국",
     "구리",
@@ -410,14 +410,14 @@
     "1990 일본 버블 붕괴"
    ],
    "headlines": [
+    "China’s economy weakening: report - Taipei Times",
+    "Denza Z officially launched: starting at 539,900 yuan - Gasgoo",
     "China’s Economy: Barely Growing in 2026, Same or Worse in 2027 - Rhodium Group",
-    "Robbyant funding hits $900M, four times the reported first target - The Next Web",
-    "Capital has once again set its sights on coffee priced at 30 yuan per cup. - eu.36kr.com",
-    "Lucas Wong, Ning Chang, Tsao Jui-yuan on 'A Time' - Variety"
+    "2-Year-Old Ant Startup Valued Over 10 Billion Yuan: Its Unstoppable Ambition Finally Unveiled - 36Kr"
    ]
   },
   "핵심 광물": {
-   "ratio": 0.8660959503089148,
+   "ratio": 0.895216141248591,
    "level": "보통",
    "links": [
     "구리",
@@ -425,14 +425,14 @@
    ],
    "history": [],
    "headlines": [
-    "California’s Lithium Valley at a Crossroads: A Year of Photos in Imperial County - Capital & Main",
-    "Missed Lynas Rare Earths (ASX:LYC)'s Run? Here's What Changed - Yahoo Finance",
-    "Water-Based Assembly Improves Carbon Nitride Interlayers in Lithium–Sulfur Cells - Bioengineer.org",
-    "Exclusive | ‘More powerful than rare earths’: China has plenty of ways to hit back at the US - South China Morning Post"
+    "How Rare Earths Turbocharge the Sky-High Drone Industry - ETF Database",
+    "Lithium-ion battery fire injures 2 aboard San Diego-bound Southwest flight - NBC 7 San Diego",
+    "Two injured in lithium battery fire aboard San Diego-bound Southwest flight - 10News.com",
+    "A community fighting over lithium mining in Portugal is using social media to gain new allies - Global Voices"
    ]
   },
   "식량·농산물": {
-   "ratio": 0.7036274085739617,
+   "ratio": 0.7009786511029624,
    "level": "감소",
    "links": [
     "식량",
@@ -440,15 +440,15 @@
    ],
    "history": [],
    "headlines": [
-    "Car drives through Hobby Lobby in Wheat Ridge, injuring 3 - Denver Gazette",
-    "Wheat Rebounds on Tuesday - Barchart.com",
-    "Oregon’s Corn celebrates wheat growers’ resilience - Capital Press",
-    "Soybeans, Corn and Wheat Bounce on Turnaround Tuesday Despite Higher U.S. Dollar | Tuesday, Dec. 29, 2026 - Successful Farming"
+    "Fertilizer Prices Mostly Lower; UAN28, UAN32 Higher - DTN Progressive Farmer",
+    "Soybean futures slip on CONAB report; Wheat futures firm. - CME Group",
+    "Wheat Back to Mixed Midday Trade - Barchart.com",
+    "Iran war leaves US farmers with higher diesel and fertilizer bills heading into 2027 - AgroLatam"
    ]
   },
   "전기차·배터리": {
-   "ratio": 0.7151996968901326,
-   "level": "감소",
+   "ratio": 0.9709784893055897,
+   "level": "보통",
    "links": [
     "구리",
     "중국",
@@ -456,14 +456,14 @@
    ],
    "history": [],
    "headlines": [
-    "'Most Companies Are Struggling': Executive Shares An Uncomfortable Truth About Solid-State EV Batteries - InsideEVs",
-    "EV Battery Recycling: Regulation, Traceability And Responsibility - Auto Recycling World",
-    "New electric vehicle charging station available in Calvert City, Ky. - KFVS12",
-    "Math doesn't add up on Texas' electric vehicle registration fee | Letters - Austin American-Statesman"
+    "The Top Five EV Battery Trends That Defined 2026 - InsideEVs",
+    "Local fire departments adapt to challenges of electric vehicle crashes - RochesterFirst",
+    "Jeep-maker Stellantis Sells Stake in EV Battery Venture to Samsung - IndustryWeek",
+    "China Unveils Fresh Subsidies for Electric Vehicle Buyers - WSJ"
    ]
   },
   "바이오·비만치료제": {
-   "ratio": 0.8902945440220162,
+   "ratio": 0.904394920041814,
    "level": "보통",
    "links": [
     "헬스케어",
@@ -471,14 +471,14 @@
    ],
    "history": [],
    "headlines": [
-    "Preclinical study explores a drug target for obesity-related atrial fibrillation - Medical Xpress",
-    "Michigan tried to save drug costs by limiting GLP 1 usage - EUP News",
-    "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027 - Yahoo Finance",
-    "Japanese clinics woo Koreans with Eli Lilly’s new obesity pill, dubbed ‘Sushidayo' - KED Global"
+    "Amgen’s (AMGN) Obesity Drug MariTide Could Be a Game Changer. Hedge Funds Are Taking Notice - Yahoo Finance",
+    "Japan’s appetite is surviving the GLP-1 boom - East Asia Forum",
+    "Why did Zealand hit pause on its obesity drug? - Longevity.Technology",
+    "Diabetes: Most-Read Stories of 2026 - Drug Topics"
    ]
   },
   "양자·로봇": {
-   "ratio": 0.7866897759548461,
+   "ratio": 0.7609037984926194,
    "level": "감소",
    "links": [
     "빅테크",
@@ -488,14 +488,14 @@
     "1995 인터넷 붐"
    ],
    "headlines": [
-    "UC San Diego to Lead $6 Million Statewide Quantum Computing Initiative - UC San Diego Today",
-    "IBM joins California’s push to train students in quantum computing - The Next Web",
-    "Tesla's Optimus vs. Agility's Digit: Only 1 Humanoid Robot Has Paying Customers Today - The Motley Fool",
-    "Ant Group’s Robbyant Raises Around $900 Million to Develop Humanoid Robot Tech - WSJ"
+    "UC San Diego to Lead $6 Million Statewide Quantum Computing Initiative - The Quantum Insider",
+    "Quantum computing funds go to UCLA, USC, Cal State Long Beach - Los Angeles Daily News",
+    "Top 10 quantum computing stories of 2026 - Computer Weekly",
+    "Better Quantum Computing Stock: Nvidia vs. Alphabet - The Motley Fool"
    ]
   },
   "사이버보안": {
-   "ratio": 0.8452316136845965,
+   "ratio": 0.8334022415110267,
    "level": "보통",
    "links": [
     "빅테크",
@@ -503,14 +503,14 @@
    ],
    "history": [],
    "headlines": [
-    "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack - The Hacker News",
-    "Cyberattack on Publisher of the Journal Nature Stymies Scientific Research - The New York Times",
-    "U of A hit by ‘sophisticated cyberattack,’ will take months to fully resolve, dean was told - Arizona Daily Star",
-    "What AI-driven ransomware threats mean for Florida's small businesses - Spectrum News 13"
+    "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
+    "Google says the Gemini hack was material. It hasn’t said why - CNBC",
+    "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight - Yahoo Finance",
+    "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks - The New York Times"
    ]
   },
   "방산": {
-   "ratio": 0.9525037768525001,
+   "ratio": 0.9499390198983393,
    "level": "보통",
    "links": [
     "방산",
@@ -519,29 +519,24 @@
    ],
    "history": [],
    "headlines": [
-    "Cuban Drones Photos Posted by Trump Don’t Indicate Immediate Security Risk, Weapons Experts Say - The New York Times",
-    "How Cuba got drones to deter a U.S. attack — guaranteeing one instead - Fortune",
-    "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
-    "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes - PBS"
+    "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat - The New York Times",
+    "EXCLUSIVE: Trump was briefed on Israeli intelligence suggesting Cuba threat, sources say - Reuters",
+    "PRENEU Completes Delivery of Military Training Drones - www.thelec.net",
+    "A military menace or a ‘garage experiment’? Experts question US claims about Cuban drones - AP News"
    ]
   },
   "고용·노동": {
-   "ratio": 0.7429254659665511,
+   "ratio": 0.7550210761219935,
    "level": "감소",
    "links": [
     "미국",
     "금리"
    ],
    "history": [],
-   "headlines": [
-    "Tech layoffs 2026: Tracking the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others - Yahoo Tech",
-    "Union workers strike Bimbo Bakeries in East Brunswick over pay and health care - News 12 - Hudson Valley",
-    "See which companies made the biggest Michigan layoffs in 2026 - MLive.com",
-    "Bimbo Bakeries Teamsters Launch ULP Strike - International Brotherhood of Teamsters"
-   ]
+   "headlines": []
   },
   "빅테크 규제": {
-   "ratio": 1.0013967725638206,
+   "ratio": 0.9697368187230111,
    "level": "보통",
    "links": [
     "빅테크",
@@ -550,14 +545,14 @@
    ],
    "history": [],
    "headlines": [
-    "A guide to Congress’ big plans for Big Tech - The Verge",
-    "Hedge Funds Got Private Access to Trump Antitrust Officials as $77.5 Billion in Deals Hung in the Balance - BigGo Finance",
-    "Lula administration gets win in Brazil with passage of digital markets bill - MLex",
-    "Predictions for 2027: Trump Will Resign as the AI Bubble Pops - BIG by Matt Stoller"
+    "Firefox Gained 8 Million New Users in 2026 Because of the EU DMA - Thurrott.com",
+    "Supreme Court Narrows Scope of Potential Liability for Joint Ventures Under Antitrust Laws - Legal 500",
+    "Antitrust Regulator Blocks 20 Trillion Won NAVER-Dunamu Merger - Seoul Economic Daily",
+    "Google's internal data collection on competing apps raises new antitrust questions - Mashable"
    ]
   },
   "인구·고령화": {
-   "ratio": 0.882100661298802,
+   "ratio": 0.9138116178386525,
    "level": "보통",
    "links": [
     "한국",
@@ -568,10 +563,10 @@
     "1990 일본 버블 붕괴"
    ],
    "headlines": [
+    "Aging Population ETF declares semi-annual distribution of $0.1900 - TradingView",
+    "France's aging population poses an existential threat to its welfare system - Le Monde.fr",
     "Taiwan to introduce monthly child allowance as birth rate hits record low - Korea JoongAng Daily",
-    "Aging Population, Workforce Shortages Challenge New Hampshire’s Long-Term Care System - My Keene Now",
-    "Baby, Israel has a bright future! Nation’s birth-rate boom defies fall across the West - The Jewish Chronicle",
-    "Iran's Birth Rate Has Fallen Below Its Worst-Case Forecast. A Senior Official Warns The Country Is 'Completely Unprepared.' - Yahoo"
+    "Aging Population, Workforce Shortages Challenge New Hampshire’s Long-Term Care System - My Keene Now"
    ]
   }
  },
@@ -584,7 +579,7 @@
  "paths": [
   {
    "theme": "금융 불안",
-   "ratio": 2.4136534248611023,
+   "ratio": 2.3071597489543727,
    "level": "급증",
    "asset": "IEF",
    "hops": 2,
@@ -592,7 +587,7 @@
   },
   {
    "theme": "금융 불안",
-   "ratio": 2.4136534248611023,
+   "ratio": 2.3071597489543727,
    "level": "급증",
    "asset": "BIL",
    "hops": 2,
@@ -600,7 +595,7 @@
   },
   {
    "theme": "금융 불안",
-   "ratio": 2.4136534248611023,
+   "ratio": 2.3071597489543727,
    "level": "급증",
    "asset": "GLD",
    "hops": 2,
@@ -608,15 +603,15 @@
   },
   {
    "theme": "분쟁·전쟁",
-   "ratio": 1.0969872223288315,
-   "level": "보통",
+   "ratio": 1.2002869497638644,
+   "level": "증가",
    "asset": "GLD",
    "hops": 2,
    "text": "분쟁·전쟁 —영향→ 금 ←노출— GLD"
   },
   {
    "theme": "빅테크 규제",
-   "ratio": 1.0013967725638206,
+   "ratio": 0.9697368187230111,
    "level": "보통",
    "asset": "IEF",
    "hops": 2,
@@ -624,7 +619,7 @@
   },
   {
    "theme": "빅테크 규제",
-   "ratio": 1.0013967725638206,
+   "ratio": 0.9697368187230111,
    "level": "보통",
    "asset": "BIL",
    "hops": 2,
@@ -632,63 +627,15 @@
   },
   {
    "theme": "빅테크 규제",
-   "ratio": 1.0013967725638206,
+   "ratio": 0.9697368187230111,
    "level": "보통",
    "asset": "GLD",
    "hops": 4,
    "text": "빅테크 규제 —영향→ 미국 ←소재— 연준 —결정→ 달러 ←노출— GLD"
   },
   {
-   "theme": "일본·엔캐리",
-   "ratio": 1.0006293266205162,
-   "level": "보통",
-   "asset": "IEF",
-   "hops": 2,
-   "text": "일본·엔캐리 —영향→ 금리 ←노출— IEF"
-  },
-  {
-   "theme": "일본·엔캐리",
-   "ratio": 1.0006293266205162,
-   "level": "보통",
-   "asset": "BIL",
-   "hops": 2,
-   "text": "일본·엔캐리 —영향→ 금리 ←노출— BIL"
-  },
-  {
-   "theme": "일본·엔캐리",
-   "ratio": 1.0006293266205162,
-   "level": "보통",
-   "asset": "GLD",
-   "hops": 2,
-   "text": "일본·엔캐리 —영향→ 달러 ←노출— GLD"
-  },
-  {
-   "theme": "방산",
-   "ratio": 0.9525037768525001,
-   "level": "보통",
-   "asset": "IEF",
-   "hops": 2,
-   "text": "방산 —영향→ 미국 ←노출— IEF"
-  },
-  {
-   "theme": "방산",
-   "ratio": 0.9525037768525001,
-   "level": "보통",
-   "asset": "BIL",
-   "hops": 2,
-   "text": "방산 —영향→ 미국 ←노출— BIL"
-  },
-  {
-   "theme": "방산",
-   "ratio": 0.9525037768525001,
-   "level": "보통",
-   "asset": "GLD",
-   "hops": 4,
-   "text": "방산 —영향→ 미국 ←소재— 연준 —결정→ 달러 ←노출— GLD"
-  },
-  {
    "theme": "부동산",
-   "ratio": 0.9344561688311689,
+   "ratio": 0.9614668337114414,
    "level": "보통",
    "asset": "IEF",
    "hops": 2,
@@ -696,7 +643,7 @@
   },
   {
    "theme": "부동산",
-   "ratio": 0.9344561688311689,
+   "ratio": 0.9614668337114414,
    "level": "보통",
    "asset": "BIL",
    "hops": 2,
@@ -704,39 +651,39 @@
   },
   {
    "theme": "부동산",
-   "ratio": 0.9344561688311689,
+   "ratio": 0.9614668337114414,
    "level": "보통",
    "asset": "GLD",
    "hops": 4,
    "text": "부동산 —영향→ 금리 ←결정— 연준 —결정→ 달러 ←노출— GLD"
   },
   {
-   "theme": "제재·탈달러",
-   "ratio": 0.9238940374191291,
-   "level": "보통",
-   "asset": "GLD",
-   "hops": 2,
-   "text": "제재·탈달러 —영향→ 금 ←노출— GLD"
-  },
-  {
-   "theme": "제재·탈달러",
-   "ratio": 0.9238940374191291,
+   "theme": "방산",
+   "ratio": 0.9499390198983393,
    "level": "보통",
    "asset": "IEF",
-   "hops": 4,
-   "text": "제재·탈달러 —영향→ 달러 ←결정— 연준 —결정→ 금리 ←노출— IEF"
+   "hops": 2,
+   "text": "방산 —영향→ 미국 ←노출— IEF"
   },
   {
-   "theme": "제재·탈달러",
-   "ratio": 0.9238940374191291,
+   "theme": "방산",
+   "ratio": 0.9499390198983393,
    "level": "보통",
    "asset": "BIL",
+   "hops": 2,
+   "text": "방산 —영향→ 미국 ←노출— BIL"
+  },
+  {
+   "theme": "방산",
+   "ratio": 0.9499390198983393,
+   "level": "보통",
+   "asset": "GLD",
    "hops": 4,
-   "text": "제재·탈달러 —영향→ 달러 ←결정— 연준 —결정→ 금리 ←노출— BIL"
+   "text": "방산 —영향→ 미국 ←소재— 연준 —결정→ 달러 ←노출— GLD"
   },
   {
    "theme": "러시아·우크라이나",
-   "ratio": 0.9232926258464565,
+   "ratio": 0.932378338555714,
    "level": "보통",
    "asset": "IEF",
    "hops": 4,
@@ -744,7 +691,7 @@
   },
   {
    "theme": "러시아·우크라이나",
-   "ratio": 0.9232926258464565,
+   "ratio": 0.932378338555714,
    "level": "보통",
    "asset": "BIL",
    "hops": 4,
