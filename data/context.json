@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "strategy": "광역 지수 레버리지 추세 (D안, 금 10%)",
  "targets": {
   "GLD": 0.1,
@@ -10,8 +10,8 @@
   "TQQQ": {
    "on": false,
    "base": "QQQ",
-   "gap": -0.018548323204090944,
-   "vol": 0.8372078315823741,
+   "gap": -0.026464352557157178,
+   "vol": 0.8198363213977712,
    "hold": {
     "BIL": 1.0
    }
@@ -19,8 +19,8 @@
   "UPRO": {
    "on": false,
    "base": "SPY",
-   "gap": 0.0035642812572722615,
-   "vol": 0.6166192526430041,
+   "gap": -0.005973739073557693,
+   "vol": 0.6153508085230863,
    "hold": {
     "BIL": 1.0
    }
@@ -30,7 +30,7 @@
   "실업률": "4.0% (12개월 평균 4.23%, 2026-11)",
   "물가상승률": "3.7% 전년비 (2026-11)",
   "장단기 금리차": "+0.23%p",
-  "신용 스프레드": "1.57%p",
+  "신용 스프레드": "1.59%p",
   "WTI 유가": "$80.9 (1개월 -3.0%)",
   "달러 지수": "125.4 (1개월 +1.1%)"
  },
@@ -43,7 +43,7 @@
  },
  "issues": {
   "무역·관세": {
-   "ratio": 0.6654131133045336,
+   "ratio": 0.6623697422380007,
    "level": "감소",
    "links": [
     "미국",
@@ -54,10 +54,15 @@
    "history": [
     "1930 스무트-홀리 관세"
    ],
-   "headlines": []
+   "headlines": [
+    "The U.S. raises tariffs on vehicles and auto parts from Canada to 35% - NPR",
+    "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
+    "Trump hikes Canada auto tariffs to 35% - CNBC",
+    "US raises tariff on Canadian autos, intensifying trade war - Reuters"
+   ]
   },
   "분쟁·전쟁": {
-   "ratio": 1.2002869497638644,
+   "ratio": 1.2210032660581192,
    "level": "증가",
    "links": [
     "중동",
@@ -70,14 +75,14 @@
     "1973 1차 오일쇼크"
    ],
    "headlines": [
-    "Pope urges US, Cuba to put Cuban people's well-being first following missile strike - National Catholic Reporter",
-    "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana - The New York Times",
-    "One killed and dozens wounded in Houthi missile attack on Taiz, local authorities say - Middle East Eye",
-    "Ukraine hit by huge missile and drone attack shortly before start of ceasefire - The Guardian"
+    "Pope urges US, Cuba to put Cuban people's well-being first following missile strike - usccb",
+    "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+    "Lockheed Martin Tests Ramjet Missile For Army Maritime Strike Program - USNI News",
+    "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes - BBC"
    ]
   },
   "중동·에너지": {
-   "ratio": 0.5722040826996256,
+   "ratio": 0.5900925661265144,
    "level": "감소",
    "links": [
     "원유",
@@ -88,14 +93,14 @@
     "1979 2차 오일쇼크와 볼커"
    ],
    "headlines": [
-    "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil - U.S. Energy Information Administration (EIA) (.gov)",
-    "Strike near Strait of Hormuz leaves vessel on fire - The Hill",
-    "Another ‘non-compliant’ oil tanker catches fire in Strait of Hormuz: Iranian navy - Anadolu Ajansı",
-    "Oil prices rise as trouble returns to the Strait of Hormuz - Yahoo Finance Singapore"
+    "OPEC Holds Host of Energy Dialogues in December - Rigzone",
+    "Iran’s Revolutionary Guards say 4 tankers caught fire in Strait of Hormuz - Anadolu Ajansı",
+    "Strait of Hormuz is not just a chokepoint, it is a weapon - Arab News",
+    "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil - U.S. Energy Information Administration (EIA) (.gov)"
    ]
   },
   "중앙은행·금리": {
-   "ratio": 0.8327325485738217,
+   "ratio": 0.8482277121374866,
    "level": "보통",
    "links": [
     "금리",
@@ -107,14 +112,14 @@
     "2022 인플레이션 긴축"
    ],
    "headlines": [
-    "Gold Drops as Fed Minutes Boost Rate Hike Expectations - WSJ",
-    "Federal Reserve meeting minutes point to more rate hikes - The Hill",
-    "Office of the People's Counsel pushes back on BGE's rate hike request - WBAL-TV",
-    "Fed Minutes Show All Officials Supported December Rate Hike - Bloomberg.com"
+    "Matt Towery’s 2027 predictions: AI crisis, summer interest rate cut and growing risks in Ukraine - FOX 13 Tampa Bay",
+    "FOMC minutes: Despite unanimous December decision, a jumbo Fed rate hike was discussed - Scotsman Guide",
+    "National Grid seeking rate hike again, SLC legislature shoots down treasurer's raise, Town of Potsdam approves contract with Teamsters - North Country Now",
+    "Rep. Mannion blasts National Grid rate hike plan that could add $300 a year - WSTM"
    ]
   },
   "인플레이션": {
-   "ratio": 0.7032145967849535,
+   "ratio": 0.7046920781396021,
    "level": "감소",
    "links": [
     "금리",
@@ -126,14 +131,14 @@
     "2022 인플레이션 긴축"
    ],
    "headlines": [
-    "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
-    "Fed worries businesses are getting comfortable raising prices - Axios",
-    "FCC Increases Amateur Application Fees for Inflation - ARRL",
-    "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive - Reuters"
+    "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg.com",
+    "We still have an inflation problem and therefore a Fed problem in '27, says Ed Yardeni - CNBC",
+    "Does The Diversity Jurisdiction Inflation Adjustment Act Apply To Pending Cases? - Divided Argument | Substack",
+    "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ"
    ]
   },
   "AI·기술": {
-   "ratio": 0.7817738256859244,
+   "ratio": 0.7905527808722258,
    "level": "감소",
    "links": [
     "빅테크",
@@ -145,14 +150,14 @@
     "2000 닷컴 붕괴"
    ],
    "headlines": [
-    "A new state law appears to halt a controversial data center in Massena, for now - NCPR: North Country Public Radio",
-    "How Big Is Texas’ Data-Center Plan? We’ll Show You - WSJ",
-    "New Mexico Supreme Court grants halt on Lea County data center deal - Source New Mexico",
-    "My Favorite Story of the Year: Catholics in the Age of Artificial Intelligence - National Catholic Register"
+    "DeWine signs data center bill as Ohio awaits Democratic governor - Politico",
+    "The Case for Selling American AI Chips to China - Reason Magazine",
+    "Google’s Botetourt County data center: A 2026 recap of the project and debate - WSLS",
+    "DeKalb begins 2027 with data center rules still undecided - decaturish.com"
    ]
   },
   "반도체 공급망": {
-   "ratio": 0.21078973029181858,
+   "ratio": 0.7287558721327178,
    "level": "감소",
    "links": [
     "반도체",
@@ -161,14 +166,14 @@
    ],
    "history": [],
    "headlines": [
-    "GCU, TSMC expand semiconductor workforce training - The Foothills Focus",
-    "What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Higher Chip Prices? - Yahoo Finance Singapore",
-    "TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway - 24/7 Wall St.",
-    "TSMC shares slightly up as holidays draw in - Taipei Times"
+    "Former Eugene Hynix plant purchased by semiconductor company - Oregon Public Broadcasting - OPB",
+    "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain - Yahoo Finance",
+    "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever? - The Motley Fool",
+    "Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a Better Buy for 2027? - Nasdaq"
    ]
   },
   "대만·중국 긴장": {
-   "ratio": 0.914327470118482,
+   "ratio": 0.9929147888062049,
    "level": "보통",
    "links": [
     "대만",
@@ -177,14 +182,14 @@
    ],
    "history": [],
    "headlines": [
-    "China's military muscle, Japan's currency crunch and Russia's Asian outreach: 2027 preview - Breaking Defense",
-    "US Says China’s Military Sought DeepSeek, Alibaba AI Models in 2025 - The Defense Post",
-    "Pentagon report lays out Chinese advancements in military aircraft and space systems - DefenseScoop",
+    "Breaking down the Pentagon’s 2026 report on China’s military might - Deseret News",
+    "The Pentagon Just Released Its Annual China Military Report—Here’s What’s in It - The National Interest",
+    "The South China Sea cauldron threatens to boil over - Defense News",
     "\"International Disputes in the South China Sea\" - by CWP alum Cheng-Chwee Kuik | - Columbia-Harvard China and the World Program"
    ]
   },
   "금융 불안": {
-   "ratio": 2.3071597489543727,
+   "ratio": 2.160623921218643,
    "level": "급증",
    "links": [
     "금리",
@@ -195,14 +200,14 @@
     "2008 글로벌 금융위기"
    ],
    "headlines": [
+    "National debt crisis heading into 2027 - FOX 13 Tampa Bay",
     "A U.S. Debt Crisis Isn’t Coming—It’s Here - The Atlantic",
-    "US debt crisis may be only way to force fiscal reform, warns senator - Financial Times",
-    "Debt crisis: America's biggest bill isn't its military anymore – how the US is spending over $1 trillion j - The Economic Times",
-    "Ray Dalio Debt Crisis Warning Focuses on Why Investors Should Ditch Market Timing and Hedge With Gold - Crowdfund Insider"
+    "‘Probably Going to Hit a Debt Crisis’: Ron Johnson Warns Bond Markets Could Force US to Confront the Nearly $41 Trillion Obligation - TradingView",
+    "From Avon’s Sale to Bally’s Debt Crisis: Fashion’s Biggest Business Stories of 2026 - Modaes"
    ]
   },
   "선거·정치": {
-   "ratio": 0.31017741092672735,
+   "ratio": 0.41182137204981767,
    "level": "감소",
    "links": [
     "미국",
@@ -210,14 +215,14 @@
    ],
    "history": [],
    "headlines": [
-    "Candidate lawsuits across Miami-Dade and Florida spark new election bill - Miami Herald",
-    "Entire Nebraska Elections Division resigns ahead of incoming SOS Scott Petersen tenure - Nebraska Examiner",
-    "Chicago Mayor Brandon Johnson's name to appear on ballot in February 2027 election despite challenges to signatures - ABC7 Chicago",
-    "Texas 2026 live midterm election results - ABC7 New York"
+    "The year in pictures: A consequential election and other events shaped 2026 - Alaska Beacon",
+    "Why 2027 Is a Pivotal Election Year for Europe—and the Races You Need to Watch - Time Magazine",
+    "Georgia in 2026: a landslide election, data centers, changes for education and the environment - Capitol Beat",
+    "Rep. Al Green Holds News Briefing on Articles of Impeachment Against President Trump - C-SPAN"
    ]
   },
   "보건·팬데믹": {
-   "ratio": 0.9080472363676204,
+   "ratio": 0.8804404286291434,
    "level": "보통",
    "links": [
     "미국",
@@ -227,14 +232,14 @@
     "2020 코로나 폭락"
    ],
    "headlines": [
+    "Quick takes: FDA probes Listeria outbreak, NIH to begin vaccine-injury study enrollment, WHO releases MERS details - CIDRAP",
     "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo - UN News",
-    "Third infant dies of measles in Indiana, outbreak deaths now four - WFYI",
-    "The perils of hosting a party in a 'flaking epidemic' - WBUR",
-    "Wisconsin measles outbreak surpasses 3K cases, highest in US - FOX 9 Minneapolis-St. Paul"
+    "DRC Ebola outbreak 'growing exponentially,' UN says - DW.com",
+    "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)"
    ]
   },
   "기후·재해": {
-   "ratio": 0.6094953410041691,
+   "ratio": 0.5944367761831215,
    "level": "감소",
    "links": [
     "원유",
@@ -242,14 +247,14 @@
    ],
    "history": [],
    "headlines": [
-    "Magnitude 3.1 earthquake rattles Tennessee along New Madrid Seismic Zone, an area with a seismic history - FOX Weather",
-    "Greetings from Iraq's central marshes, where water is returning after drought - NPR",
-    "Memphis Prepares for Conference Opener Against the Tulsa Golden Hurricane - University of Memphis Athletics",
-    "Hawaii wildfire forces hundreds to evacuate before orders are lifted - Scripps News"
+    "Magnitude 3.0 earthquake strikes Manhattan Beach area, USGS says - ABC7 Los Angeles",
+    "Magnitude 3.0 earthquake rattles Southern California as millions are drenched by monster storm - FOX Weather",
+    "3.0-magnitude earthquake strikes near Manhattan Beach - CBS News",
+    "Magnitude-3.0 earthquake shakes Manhattan Beach area - NBC Los Angeles"
    ]
   },
   "에너지 전환·전력": {
-   "ratio": 0.6383972816083817,
+   "ratio": 0.6847006205653805,
    "level": "감소",
    "links": [
     "구리",
@@ -257,14 +262,14 @@
    ],
    "history": [],
    "headlines": [
-    "Is NC's power grid at risk this winter? What the DOE orders mean - The Asheville Citizen Times",
-    "Nuclear Power Alone Won’t Solve Taiwan’s Energy Security Woes - The Diplomat – Asia-Pacific Current Affairs Magazine",
-    "Once Taboo, Nuclear Power Gains Unfamiliar Allies: Democratic Governors - The New York Times",
-    "Power Grid Emergency Hits 5 US States as Officials Warn of Potential Blackouts - Clarin.com"
+    "When Can the Federal Government Issue Power Grid Emergency Orders? - Law Commentary",
+    "Holtec says Palisades Nuclear Power Plant teams begin final stages of reactor startup - WWMT",
+    "US Power Grid Emergency—Trump Admin Orders Expand Amid Outage Fears - Newsweek",
+    "As heat strains Peru's power grid, the question becomes who pays - BNamericas"
    ]
   },
   "제재·탈달러": {
-   "ratio": 0.8951569712580653,
+   "ratio": 0.8522987627921186,
    "level": "보통",
    "links": [
     "러시아",
@@ -275,14 +280,14 @@
     "1971 닉슨 쇼크"
    ],
    "headlines": [
-    "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran - WSJ",
-    "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs - CBC",
-    "Will Switzerland adopt EU sanctions against Russian sport? - Howl.Link",
-    "Kyrgyzstan Targets Sanctions Evasion With Company Closures and Tighter Cryptocurrency Controls - UNITED24 Media"
+    "China Sets Framework for Retaliation Against Financial Sanctions - Bloomberg.com",
+    "Türkiye Says US Must Lift Sanctions, Restrictions After Removal of S-400 Systems - ASHARQ AL-AWSAT English",
+    "Turkey Presses US to Lift Sanctions After Shipping Out Its S-400s - The Defense Post",
+    "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran - WSJ"
    ]
   },
   "러시아·우크라이나": {
-   "ratio": 0.932378338555714,
+   "ratio": 0.9388514318718,
    "level": "보통",
    "links": [
     "러시아",
@@ -294,14 +299,14 @@
     "2022 인플레이션 긴축"
    ],
    "headlines": [
-    "Russia-Ukraine ceasefire begins after deadly attacks, prisoner swap - Al Jazeera",
-    "Trump says he spoke to Putin and has a 'strong feeling' the Russian leader wants to end Ukraine war - DW.com",
-    "Trump says he has a 'strong feeling' Putin wants to end war as Russia and Ukraine swap prisoners - ABC News - Breaking News, Latest News and Videos",
-    "Ukraine war briefing: Russian airstrikes hit Kyiv ahead of New Year ceasefire - The Guardian"
+    "Russia-Ukraine war: New year ceasefire appears to hold - BBC",
+    "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners - Al Jazeera",
+    "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners - PBS",
+    "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows - The Guardian"
    ]
   },
   "한반도·북한": {
-   "ratio": 0.5054076596548086,
+   "ratio": 0.5270308179303316,
    "level": "감소",
    "links": [
     "북한",
@@ -309,14 +314,14 @@
    ],
    "history": [],
    "headlines": [
-    "Kim Jong Un Says US Strikes On Cuba Justify North Korea's Nuclear Buildup. Two Missile Units To Go On Alert In January. - International Business Times",
-    "More missiles than ever, and zero Trump talks: North Korea’s 2026 in numbers - NK News",
     "After Cuba, what does North Korea’s nuclear ‘renewal’ mean? - South China Morning Post",
-    "North Korea’s ICBM Arsenal: From Hwasong-14 to 2027 Combat Units - ClashReport"
+    "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal - PBS",
+    "Kim Jong Un puts nuclear units on alert after Donald Trump’s ‘barbaric’ US strikes on Cuba - The Independent",
+    "Kim Says New North Korean ICBM Units to Go on Combat Duty in January - The Defense Post"
    ]
   },
   "달러·환율": {
-   "ratio": 0.8368405081134347,
+   "ratio": 0.8429710312145765,
    "level": "보통",
    "links": [
     "달러",
@@ -327,13 +332,13 @@
    ],
    "headlines": [
     "U.S. Dollar Index Prices In a Hawkish Fed and the Euro Absorbs It - www.stonex.com",
-    "US Dollar Index (DXY) sits near 21-month peak, around 106.80 ahead of FOMC Minutes - FXStreet",
-    "Dollar Index Hits 106.95 on Fed's Hawkish Minutes…Won-Dollar Exchange Rate Fluctuates in Upper 1,330s - BigGo Finance",
-    "Brent crude tumbles 4.78% to $85.10 as Treasury yields slip across the curve - CEO Economy"
+    "US Dollar Index Price Forecast: Rally extends beyond 107.00 - FXStreet",
+    "Dollar Posts Biggest Gain Since 2015 as Won Rises 8.5% on Semiconductor Boom - 조선일보",
+    "U.S. Dollar Index at 106.937 as Markets Eye Weekly Jobless Claims - TradingView"
    ]
   },
   "일본·엔캐리": {
-   "ratio": 0.9192947745399721,
+   "ratio": 0.9730613337412053,
    "level": "보통",
    "links": [
     "일본",
@@ -343,10 +348,15 @@
    "history": [
     "1990 일본 버블 붕괴"
    ],
-   "headlines": []
+   "headlines": [
+    "Bank of Japan might be forced to tighten in 2027 more than forecast - The Japan Times",
+    "Bank of Japan Interest-Rate Normalisation: What the World Economy Must Watch in 2027 - kalkine.ca",
+    "Bank of Japan debated inflationary impact of weak yen, December summary shows - Forex Factory",
+    "USD/JPY Analysis: Yen Struggles Despite BoJ Rate Hike - Forex.com"
+   ]
   },
   "미국 부채·재정": {
-   "ratio": 0.7064571904583011,
+   "ratio": 0.724698042482299,
    "level": "감소",
    "links": [
     "미국",
@@ -358,14 +368,14 @@
     "1971 닉슨 쇼크"
    ],
    "headlines": [
-    "A U.S. Debt Crisis Isn’t Coming—It’s Here - The Atlantic",
-    "Short-term Treasury yields inch lower as investors assess Fed minutes - CNBC",
-    "Beyond Fed Expectations: What Drives Treasury Yields? - Federal Reserve Bank of St. Louis",
-    "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com"
+    "Treasury yields notch two-month high in New Year’s Eve sell-off - Scotsman Guide",
+    "Market slides, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - Los Angeles Times",
+    "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century - Bloomberg.com",
+    "Treasury Yields Snapshot: December 31, 2026 - Advisor Perspectives"
    ]
   },
   "부동산": {
-   "ratio": 0.9614668337114414,
+   "ratio": 0.9984200601396463,
    "level": "보통",
    "links": [
     "금리",
@@ -377,14 +387,14 @@
     "1990 일본 버블 붕괴"
    ],
    "headlines": [
-    "Florida buyers face mortgage rates near or above 7% in 2027 - Spectrum News 13",
-    "Current Colorado Mortgage And Refinance Rates - Forbes",
-    "Demand for starter homes weakened as mortgage rates surged - RealEstateNews.com",
-    "The 3% mortgage era is long gone, but it's still haunting the 2027 housing market - Yahoo Finance"
+    "2027 housing market forecast: Mortgage rates, home prices and the AI wild card - CNBC",
+    "Today’s Refinance Mortgage Rates | Rates Chart - NerdWallet",
+    "Mortgage rates rise to close out 2026 - The Hill",
+    "Mortgage rates jump as a tough year in housing comes to a close - RealEstateNews.com"
    ]
   },
   "암호화폐": {
-   "ratio": 0.7395637061254007,
+   "ratio": 0.7376223297628076,
    "level": "감소",
    "links": [
     "암호화폐",
@@ -392,15 +402,15 @@
    ],
    "history": [],
    "headlines": [
-    "Bitcoin Is Almost 18. It’s Having a Midlife Crisis. - WSJ",
-    "Bitcoin Reclaims $50,000 on Signs of Consensus on New Security - Bloomberg.com",
-    "Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair' - Yahoo Finance",
-    "South Korea blocks Naver's $11 billion takeover of crypto exchange operator - Reuters"
+    "Bitcoin Pares Gains From Year-End Quantum Rally - WSJ",
+    "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide - The Block",
+    "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes - CoinDesk",
+    "New North Carolina law put limits on crypto ATMs, cryptocurrency kiosks, adds protections to prevent scams - ABC11 News"
    ]
   },
   "중국 경제": {
-   "ratio": 0.9506144297629423,
-   "level": "보통",
+   "ratio": 0.7737260582153258,
+   "level": "감소",
    "links": [
     "중국",
     "구리",
@@ -410,14 +420,14 @@
     "1990 일본 버블 붕괴"
    ],
    "headlines": [
-    "China’s economy weakening: report - Taipei Times",
-    "Denza Z officially launched: starting at 539,900 yuan - Gasgoo",
-    "China’s Economy: Barely Growing in 2026, Same or Worse in 2027 - Rhodium Group",
-    "2-Year-Old Ant Startup Valued Over 10 Billion Yuan: Its Unstoppable Ambition Finally Unveiled - 36Kr"
+    "China to raise euro weighting above US dollar in 2027 yuan basket adjustment - Reuters",
+    "Another One Arrives, a Chinese-Built Car Priced at One Million Yuan - Gasgoo",
+    "Xi says China's economy is set to grow about 4.6% in 2026, near the bottom of its target - Quartz",
+    "China’s economy weakening: report - Taipei Times"
    ]
   },
   "핵심 광물": {
-   "ratio": 0.895216141248591,
+   "ratio": 0.8885021295882514,
    "level": "보통",
    "links": [
     "구리",
@@ -425,14 +435,14 @@
    ],
    "history": [],
    "headlines": [
-    "How Rare Earths Turbocharge the Sky-High Drone Industry - ETF Database",
-    "Lithium-ion battery fire injures 2 aboard San Diego-bound Southwest flight - NBC 7 San Diego",
-    "Two injured in lithium battery fire aboard San Diego-bound Southwest flight - 10News.com",
-    "A community fighting over lithium mining in Portugal is using social media to gain new allies - Global Voices"
+    "Copper prices jump after Trump tariff announcement - Axios",
+    "Copper prices jump the most since July 2025 after Trump’s 15% tariff - CNBC",
+    "New Jersey officials warn against tossing batteries in curbside trash - WHYY",
+    "Lithium-ion battery to blame for northwest OKC house fire - KOKH"
    ]
   },
   "식량·농산물": {
-   "ratio": 0.7009786511029624,
+   "ratio": 0.6910227859870816,
    "level": "감소",
    "links": [
     "식량",
@@ -440,30 +450,25 @@
    ],
    "history": [],
    "headlines": [
-    "Fertilizer Prices Mostly Lower; UAN28, UAN32 Higher - DTN Progressive Farmer",
-    "Soybean futures slip on CONAB report; Wheat futures firm. - CME Group",
-    "Wheat Back to Mixed Midday Trade - Barchart.com",
-    "Iran war leaves US farmers with higher diesel and fertilizer bills heading into 2027 - AgroLatam"
+    "Wheat Falls Lower on the Final Day of 2026 - Barchart.com",
+    "Wheat Foods Council changes name to National Wheat Promotion Board - Capital Press",
+    "North Dakota Farmer Earns First National Wheat Yield Contest Win With 131-BPA Crop - DTN Progressive Farmer",
+    "Euronext wheat posts 24% yearly rise as Black Sea disruption boosts EU exports - Marine Link"
    ]
   },
   "전기차·배터리": {
-   "ratio": 0.9709784893055897,
-   "level": "보통",
+   "ratio": 0.7274775927157696,
+   "level": "감소",
    "links": [
     "구리",
     "중국",
     "한국"
    ],
    "history": [],
-   "headlines": [
-    "The Top Five EV Battery Trends That Defined 2026 - InsideEVs",
-    "Local fire departments adapt to challenges of electric vehicle crashes - RochesterFirst",
-    "Jeep-maker Stellantis Sells Stake in EV Battery Venture to Samsung - IndustryWeek",
-    "China Unveils Fresh Subsidies for Electric Vehicle Buyers - WSJ"
-   ]
+   "headlines": []
   },
   "바이오·비만치료제": {
-   "ratio": 0.904394920041814,
+   "ratio": 0.9054240693075523,
    "level": "보통",
    "links": [
     "헬스케어",
@@ -471,14 +476,14 @@
    ],
    "history": [],
    "headlines": [
-    "Amgen’s (AMGN) Obesity Drug MariTide Could Be a Game Changer. Hedge Funds Are Taking Notice - Yahoo Finance",
-    "Japan’s appetite is surviving the GLP-1 boom - East Asia Forum",
-    "Why did Zealand hit pause on its obesity drug? - Longevity.Technology",
-    "Diabetes: Most-Read Stories of 2026 - Drug Topics"
+    "New FDA-Approved Weight-Loss Drug Helped People Lose 23% of Their Body Weight - TODAY.com",
+    "FDA approves new GLP-1 weight loss drug as 2027 options grow - WNYT.com",
+    "A Boom in Weight Loss Drugs Has U.S. Factories Humming - The New York Times",
+    "What Was the Top Health Story of 2026? - MedPage Today"
    ]
   },
   "양자·로봇": {
-   "ratio": 0.7609037984926194,
+   "ratio": 0.7449775007813282,
    "level": "감소",
    "links": [
     "빅테크",
@@ -488,14 +493,14 @@
     "1995 인터넷 붐"
    ],
    "headlines": [
-    "UC San Diego to Lead $6 Million Statewide Quantum Computing Initiative - The Quantum Insider",
-    "Quantum computing funds go to UCLA, USC, Cal State Long Beach - Los Angeles Daily News",
-    "Top 10 quantum computing stories of 2026 - Computer Weekly",
-    "Better Quantum Computing Stock: Nvidia vs. Alphabet - The Motley Fool"
+    "BEST OF 2026: CT is trying to kickstart a quantum computing sector - CT Mirror",
+    "UC San Diego to Lead $6 Million Statewide Quantum Computing Initiative - UC San Diego Today",
+    "California Announces $30 Million Quantum Infrastructure Package Under Quantum California - Quantum Computing Report",
+    "What are the disadvantages of quantum computing? - SDxCentral"
    ]
   },
   "사이버보안": {
-   "ratio": 0.8334022415110267,
+   "ratio": 0.8346481617956187,
    "level": "보통",
    "links": [
     "빅테크",
@@ -503,14 +508,14 @@
    ],
    "history": [],
    "headlines": [
-    "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
-    "Google says the Gemini hack was material. It hasn’t said why - CNBC",
-    "Wyoming's cyberattack emergency puts cybersecurity stocks in the spotlight - Yahoo Finance",
-    "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks - The New York Times"
+    "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft - The Hacker News",
+    "Critical systems restored at Orlando Health after cyberattack - WESH",
+    "VDSS says cyberattack hit multiple systems, TANF benefits delayed - WSET",
+    "Vermont police records stolen in cyberattack - WCAX"
    ]
   },
   "방산": {
-   "ratio": 0.9499390198983393,
+   "ratio": 0.9474537615212326,
    "level": "보통",
    "links": [
     "방산",
@@ -519,24 +524,29 @@
    ],
    "history": [],
    "headlines": [
-    "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat - The New York Times",
-    "EXCLUSIVE: Trump was briefed on Israeli intelligence suggesting Cuba threat, sources say - Reuters",
-    "PRENEU Completes Delivery of Military Training Drones - www.thelec.net",
-    "A military menace or a ‘garage experiment’? Experts question US claims about Cuban drones - AP News"
+    "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes - CNN",
+    "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+    "Chinese engines are powering new wave of Russian drones, experts say - The Guardian",
+    "Cuban drone Trump cited as threat resembles model used for agricultural research - NBC News"
    ]
   },
   "고용·노동": {
-   "ratio": 0.7550210761219935,
+   "ratio": 0.7431704690100851,
    "level": "감소",
    "links": [
     "미국",
     "금리"
    ],
    "history": [],
-   "headlines": []
+   "headlines": [
+    "Silicon Valley’s tech workers faced a new reality in 2026: AI boom, shrinking workforces - Los Angeles Times",
+    "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news. - MarketWatch",
+    "D-FW layoffs are down. So why is finding a job still so hard? - Dallas News",
+    "AI Spending Soared in 2026, but Tech Layoffs Climbed Anyway. Now the Fight Has Reached Court - Latin Times"
+   ]
   },
   "빅테크 규제": {
-   "ratio": 0.9697368187230111,
+   "ratio": 0.980940941177863,
    "level": "보통",
    "links": [
     "빅테크",
@@ -545,14 +555,14 @@
    ],
    "history": [],
    "headlines": [
+    "Judge denies hold on Fox-Roku merger as antitrust litigation plays out - Courthouse News",
+    "California Joins The Growing Wave Of State Pre-Merger Notification Requirements - Legal 500",
     "Firefox Gained 8 Million New Users in 2026 Because of the EU DMA - Thurrott.com",
-    "Supreme Court Narrows Scope of Potential Liability for Joint Ventures Under Antitrust Laws - Legal 500",
-    "Antitrust Regulator Blocks 20 Trillion Won NAVER-Dunamu Merger - Seoul Economic Daily",
-    "Google's internal data collection on competing apps raises new antitrust questions - Mashable"
+    "Google paid off wireless carriers, device makers to preserve dominance - Mashable"
    ]
   },
   "인구·고령화": {
-   "ratio": 0.9138116178386525,
+   "ratio": 0.9337214509628303,
    "level": "보통",
    "links": [
     "한국",
@@ -563,10 +573,10 @@
     "1990 일본 버블 붕괴"
    ],
    "headlines": [
-    "Aging Population ETF declares semi-annual distribution of $0.1900 - TradingView",
     "France's aging population poses an existential threat to its welfare system - Le Monde.fr",
-    "Taiwan to introduce monthly child allowance as birth rate hits record low - Korea JoongAng Daily",
-    "Aging Population, Workforce Shortages Challenge New Hampshire’s Long-Term Care System - My Keene Now"
+    "Aging Population ETF declares semi-annual distribution of $0.1900 - TradingView",
+    "Aging Population, Workforce Shortages Challenge New Hampshire’s Long-Term Care System - My Keene Now",
+    "Taiwan to introduce monthly child allowance as birth rate hits record low - Korea JoongAng Daily"
    ]
   }
  },
@@ -579,7 +589,7 @@
  "paths": [
   {
    "theme": "금융 불안",
-   "ratio": 2.3071597489543727,
+   "ratio": 2.160623921218643,
    "level": "급증",
    "asset": "IEF",
    "hops": 2,
@@ -587,7 +597,7 @@
   },
   {
    "theme": "금융 불안",
-   "ratio": 2.3071597489543727,
+   "ratio": 2.160623921218643,
    "level": "급증",
    "asset": "BIL",
    "hops": 2,
@@ -595,7 +605,7 @@
   },
   {
    "theme": "금융 불안",
-   "ratio": 2.3071597489543727,
+   "ratio": 2.160623921218643,
    "level": "급증",
    "asset": "GLD",
    "hops": 2,
@@ -603,39 +613,15 @@
   },
   {
    "theme": "분쟁·전쟁",
-   "ratio": 1.2002869497638644,
+   "ratio": 1.2210032660581192,
    "level": "증가",
    "asset": "GLD",
    "hops": 2,
    "text": "분쟁·전쟁 —영향→ 금 ←노출— GLD"
   },
   {
-   "theme": "빅테크 규제",
-   "ratio": 0.9697368187230111,
-   "level": "보통",
-   "asset": "IEF",
-   "hops": 2,
-   "text": "빅테크 규제 —영향→ 미국 ←노출— IEF"
-  },
-  {
-   "theme": "빅테크 규제",
-   "ratio": 0.9697368187230111,
-   "level": "보통",
-   "asset": "BIL",
-   "hops": 2,
-   "text": "빅테크 규제 —영향→ 미국 ←노출— BIL"
-  },
-  {
-   "theme": "빅테크 규제",
-   "ratio": 0.9697368187230111,
-   "level": "보통",
-   "asset": "GLD",
-   "hops": 4,
-   "text": "빅테크 규제 —영향→ 미국 ←소재— 연준 —결정→ 달러 ←노출— GLD"
-  },
-  {
    "theme": "부동산",
-   "ratio": 0.9614668337114414,
+   "ratio": 0.9984200601396463,
    "level": "보통",
    "asset": "IEF",
    "hops": 2,
@@ -643,7 +629,7 @@
   },
   {
    "theme": "부동산",
-   "ratio": 0.9614668337114414,
+   "ratio": 0.9984200601396463,
    "level": "보통",
    "asset": "BIL",
    "hops": 2,
@@ -651,15 +637,79 @@
   },
   {
    "theme": "부동산",
-   "ratio": 0.9614668337114414,
+   "ratio": 0.9984200601396463,
    "level": "보통",
    "asset": "GLD",
    "hops": 4,
    "text": "부동산 —영향→ 금리 ←결정— 연준 —결정→ 달러 ←노출— GLD"
   },
   {
+   "theme": "대만·중국 긴장",
+   "ratio": 0.9929147888062049,
+   "level": "보통",
+   "asset": "IEF",
+   "hops": 4,
+   "text": "대만·중국 긴장 —영향→ 반도체 ←산업— 엔비디아 —소재→ 미국 ←노출— IEF"
+  },
+  {
+   "theme": "대만·중국 긴장",
+   "ratio": 0.9929147888062049,
+   "level": "보통",
+   "asset": "BIL",
+   "hops": 4,
+   "text": "대만·중국 긴장 —영향→ 반도체 ←산업— 엔비디아 —소재→ 미국 ←노출— BIL"
+  },
+  {
+   "theme": "빅테크 규제",
+   "ratio": 0.980940941177863,
+   "level": "보통",
+   "asset": "IEF",
+   "hops": 2,
+   "text": "빅테크 규제 —영향→ 미국 ←노출— IEF"
+  },
+  {
+   "theme": "빅테크 규제",
+   "ratio": 0.980940941177863,
+   "level": "보통",
+   "asset": "BIL",
+   "hops": 2,
+   "text": "빅테크 규제 —영향→ 미국 ←노출— BIL"
+  },
+  {
+   "theme": "빅테크 규제",
+   "ratio": 0.980940941177863,
+   "level": "보통",
+   "asset": "GLD",
+   "hops": 4,
+   "text": "빅테크 규제 —영향→ 미국 ←소재— 연준 —결정→ 달러 ←노출— GLD"
+  },
+  {
+   "theme": "일본·엔캐리",
+   "ratio": 0.9730613337412053,
+   "level": "보통",
+   "asset": "IEF",
+   "hops": 2,
+   "text": "일본·엔캐리 —영향→ 금리 ←노출— IEF"
+  },
+  {
+   "theme": "일본·엔캐리",
+   "ratio": 0.9730613337412053,
+   "level": "보통",
+   "asset": "BIL",
+   "hops": 2,
+   "text": "일본·엔캐리 —영향→ 금리 ←노출— BIL"
+  },
+  {
+   "theme": "일본·엔캐리",
+   "ratio": 0.9730613337412053,
+   "level": "보통",
+   "asset": "GLD",
+   "hops": 2,
+   "text": "일본·엔캐리 —영향→ 달러 ←노출— GLD"
+  },
+  {
    "theme": "방산",
-   "ratio": 0.9499390198983393,
+   "ratio": 0.9474537615212326,
    "level": "보통",
    "asset": "IEF",
    "hops": 2,
@@ -667,7 +717,7 @@
   },
   {
    "theme": "방산",
-   "ratio": 0.9499390198983393,
+   "ratio": 0.9474537615212326,
    "level": "보통",
    "asset": "BIL",
    "hops": 2,
@@ -675,7 +725,7 @@
   },
   {
    "theme": "방산",
-   "ratio": 0.9499390198983393,
+   "ratio": 0.9474537615212326,
    "level": "보통",
    "asset": "GLD",
    "hops": 4,
@@ -683,7 +733,7 @@
   },
   {
    "theme": "러시아·우크라이나",
-   "ratio": 0.932378338555714,
+   "ratio": 0.9388514318718,
    "level": "보통",
    "asset": "IEF",
    "hops": 4,
@@ -691,1185 +741,12 @@
   },
   {
    "theme": "러시아·우크라이나",
-   "ratio": 0.932378338555714,
+   "ratio": 0.9388514318718,
    "level": "보통",
    "asset": "BIL",
    "hops": 4,
    "text": "러시아·우크라이나 —영향→ 유럽 ←영향— 방산 —영향→ 미국 ←노출— BIL"
   }
  ],
- "forecast": {
-  "current": {
-   "as_of": "2026-11",
-   "state": {
-    "물가상승률": 3.72,
-    "실업률 추세(12개월 평균 대비)": -0.17,
-    "장단기 금리차": 1.08,
-    "신용 스프레드": 1.46,
-    "실질금리": 1.27,
-    "유가 1년 변화": 67.63,
-    "주가 10개월선 대비": 3.56,
-    "주가 1년 수익률": 8.48,
-    "주가 고점 대비": -4.18,
-    "밸류에이션(log CAPE)": 3.67
-   },
-   "summary": {
-    "S&P500": {
-     "n": 20,
-     "p_up": 0.7,
-     "median": 8.43395,
-     "p10": -16.957009999999997,
-     "p90": 26.97968000000001,
-     "mean": 4.9052999999999995
-    },
-    "미국 10년 국채": {
-     "n": 20,
-     "p_up": 0.9,
-     "median": 7.96045,
-     "p10": 0.057380000000000264,
-     "p90": 11.59863,
-     "mean": 6.6848849999999995
-    },
-    "금": {
-     "n": 20,
-     "p_up": 0.5,
-     "median": 1.15265,
-     "p10": -9.763319999999998,
-     "p90": 25.628510000000027,
-     "mean": 5.764675
-    },
-    "원유": {
-     "n": 20,
-     "p_up": 0.35,
-     "median": -10.8115,
-     "p10": -20.30189,
-     "p90": 27.863410000000016,
-     "mean": -2.9921899999999995
-    },
-    "나스닥": {
-     "n": 20,
-     "p_up": 0.65,
-     "median": 6.5841,
-     "p10": -42.61584,
-     "p90": 30.61599,
-     "mean": -2.7127349999999995
-    },
-    "S&P500 12개월 내 최대낙폭": {
-     "n": 20,
-     "p_up": 0.0,
-     "median": -2.32665,
-     "p10": -21.19493,
-     "p90": 0.0,
-     "mean": -8.134575
-    }
-   },
-   "analogs": [
-    {
-     "month": "2018-06",
-     "dist": 1.15,
-     "state": {
-      "물가상승률": 2.8,
-      "실업률 추세(12개월 평균 대비)": -0.1,
-      "장단기 금리차": 1.0,
-      "신용 스프레드": 1.9,
-      "실질금리": 0.1,
-      "유가 1년 변화": 50.2,
-      "주가 10개월선 대비": 3.5,
-      "주가 1년 수익률": 14.4,
-      "주가 고점 대비": -2.9,
-      "밸류에이션(log CAPE)": 3.5
-     },
-     "fwd": {
-      "S&P500": 10.4,
-      "미국 10년 국채": 9.0,
-      "금": 6.0,
-      "원유": -19.5,
-      "나스닥": 6.6,
-      "S&P500 12개월 내 최대낙폭": -6.9
-     },
-     "events": [
-      "2018-07 미·중 무역전쟁 관세 발효"
-     ]
-    },
-    {
-     "month": "2018-05",
-     "dist": 1.21,
-     "state": {
-      "물가상승률": 2.8,
-      "실업률 추세(12개월 평균 대비)": -0.3,
-      "장단기 금리차": 1.1,
-      "신용 스프레드": 1.9,
-      "실질금리": 0.2,
-      "유가 1년 변화": 44.3,
-      "주가 10개월선 대비": 2.7,
-      "주가 1년 수익률": 14.4,
-      "주가 고점 대비": -3.5,
-      "밸류에이션(log CAPE)": 3.4
-     },
-     "fwd": {
-      "S&P500": 3.8,
-      "미국 10년 국채": 7.1,
-      "금": -1.5,
-      "원유": -13.1,
-      "나스닥": 0.1,
-      "S&P500 12개월 내 최대낙폭": -6.3
-     },
-     "events": [
-      "2018-02 볼마게돈",
-      "2018-07 미·중 무역전쟁 관세 발효"
-     ]
-    },
-    {
-     "month": "2018-07",
-     "dist": 1.24,
-     "state": {
-      "물가상승률": 2.9,
-      "실업률 추세(12개월 평균 대비)": -0.3,
-      "장단기 금리차": 0.9,
-      "신용 스프레드": 1.9,
-      "실질금리": 0.0,
-      "유가 1년 변화": 52.2,
-      "주가 10개월선 대비": 3.8,
-      "주가 1년 수익률": 16.2,
-      "주가 고점 대비": 0.0,
-      "밸류에이션(log CAPE)": 3.5
-     },
-     "fwd": {
-      "S&P500": 8.0,
-      "미국 10년 국채": 8.8,
-      "금": 14.1,
-      "원유": -19.2,
-      "나스닥": 6.6,
-      "S&P500 12개월 내 최대낙폭": -10.2
-     },
-     "events": [
-      "2018-07 미·중 무역전쟁 관세 발효"
-     ]
-    },
-    {
-     "month": "2000-06",
-     "dist": 1.41,
-     "state": {
-      "물가상승률": 3.7,
-      "실업률 추세(12개월 평균 대비)": -0.1,
-      "장단기 금리차": 0.4,
-      "신용 스프레드": 2.4,
-      "실질금리": 2.4,
-      "유가 1년 변화": 77.9,
-      "주가 10개월선 대비": 4.2,
-      "주가 1년 수익률": 7.2,
-      "주가 고점 대비": -2.7,
-      "밸류에이션(log CAPE)": 3.8
-     },
-     "fwd": {
-      "S&P500": -14.8,
-      "미국 10년 국채": 11.7,
-      "금": -5.6,
-      "원유": -13.3,
-      "나스닥": -45.5,
-      "S&P500 12개월 내 최대낙폭": -19.5
-     },
-     "events": [
-      "2000-03 나스닥 고점·닷컴 버블 정점"
-     ]
-    },
-    {
-     "month": "2006-05",
-     "dist": 1.46,
-     "state": {
-      "물가상승률": 4.0,
-      "실업률 추세(12개월 평균 대비)": -0.3,
-      "장단기 금리차": 0.4,
-      "신용 스프레드": 1.6,
-      "실질금리": 1.1,
-      "유가 1년 변화": 42.4,
-      "주가 10개월선 대비": 2.5,
-      "주가 1년 수익률": 8.6,
-      "주가 고점 대비": -8.0,
-      "밸류에이션(log CAPE)": 3.2
-     },
-     "fwd": {
-      "S&P500": 22.8,
-      "미국 10년 국채": 7.5,
-      "금": -1.2,
-      "원유": -10.5,
-      "나스닥": 19.5,
-      "S&P500 12개월 내 최대낙폭": 0.0
-     },
-     "events": []
-    },
-    {
-     "month": "2007-10",
-     "dist": 1.47,
-     "state": {
-      "물가상승률": 3.6,
-      "실업률 추세(12개월 평균 대비)": 0.2,
-      "장단기 금리차": 0.6,
-      "신용 스프레드": 1.9,
-      "실질금리": 0.9,
-      "유가 1년 변화": 46.4,
-      "주가 10개월선 대비": 4.2,
-      "주가 1년 수익률": 14.6,
-      "주가 고점 대비": 0.0,
-      "밸류에이션(log CAPE)": 3.3
-     },
-     "fwd": {
-      "S&P500": -36.1,
-      "미국 10년 국채": 9.2,
-      "금": 6.9,
-      "원유": -11.1,
-      "나스닥": -39.8,
-      "S&P500 12개월 내 최대낙폭": -36.1
-     },
-     "events": [
-      "2007-08 서브프라임 위기 본격화"
-     ]
-    },
-    {
-     "month": "2000-07",
-     "dist": 1.53,
-     "state": {
-      "물가상승률": 3.6,
-      "실업률 추세(12개월 평균 대비)": -0.0,
-      "장단기 금리차": 0.1,
-      "신용 스프레드": 2.3,
-      "실질금리": 2.5,
-      "유가 1년 변화": 48.3,
-      "주가 10개월선 대비": 3.8,
-      "주가 1년 수익률": 9.0,
-      "주가 고점 대비": -4.2,
-      "밸류에이션(log CAPE)": 3.8
-     },
-     "fwd": {
-      "S&P500": -14.3,
-      "미국 10년 국채": 11.6,
-      "금": -5.0,
-      "원유": -11.2,
-      "나스닥": -46.2,
-      "S&P500 12개월 내 최대낙폭": -18.3
-     },
-     "events": []
-    },
-    {
-     "month": "2005-07",
-     "dist": 1.55,
-     "state": {
-      "물가상승률": 3.1,
-      "실업률 추세(12개월 평균 대비)": -0.3,
-      "장단기 금리차": 1.0,
-      "신용 스프레드": 1.8,
-      "실질금리": 1.1,
-      "유가 1년 변화": 44.3,
-      "주가 10개월선 대비": 3.3,
-      "주가 1년 수익률": 14.1,
-      "주가 고점 대비": -12.0,
-      "밸류에이션(log CAPE)": 3.3
-     },
-     "fwd": {
-      "S&P500": 5.4,
-      "미국 10년 국채": -1.8,
-      "금": 49.5,
-      "원유": 26.8,
-      "나스닥": -4.3,
-      "S&P500 12개월 내 최대낙폭": -1.8
-     },
-     "events": [
-      "2005-08 허리케인 카트리나"
-     ]
-    },
-    {
-     "month": "2005-12",
-     "dist": 1.59,
-     "state": {
-      "물가상승률": 3.3,
-      "실업률 추세(12개월 평균 대비)": -0.2,
-      "장단기 금리차": 0.6,
-      "신용 스프레드": 1.9,
-      "실질금리": 1.1,
-      "유가 1년 변화": 37.2,
-      "주가 10개월선 대비": 4.3,
-      "주가 1년 수익률": 4.9,
-      "주가 고점 대비": -10.3,
-      "밸류에이션(log CAPE)": 3.3
-     },
-     "fwd": {
-      "S&P500": 15.8,
-      "미국 10년 국채": 4.2,
-      "금": 23.5,
-      "원유": 4.4,
-      "나스닥": 9.5,
-      "S&P500 12개월 내 최대낙폭": 0.0
-     },
-     "events": []
-    },
-    {
-     "month": "2000-05",
-     "dist": 1.59,
-     "state": {
-      "물가상승률": 3.1,
-      "실업률 추세(12개월 평균 대비)": -0.1,
-      "장단기 금리차": 0.7,
-      "신용 스프레드": 2.5,
-      "실질금리": 3.3,
-      "유가 1년 변화": 62.1,
-      "주가 10개월선 대비": 2.0,
-      "주가 1년 수익률": 10.5,
-      "주가 고점 대비": -5.0,
-      "밸류에이션(log CAPE)": 3.7
-     },
-     "fwd": {
-      "S&P500": -10.6,
-      "미국 10년 국채": 13.6,
-      "금": -1.1,
-      "원유": -0.5,
-      "나스닥": -37.9,
-      "S&P500 12개월 내 최대낙폭": -17.6
-     },
-     "events": [
-      "2000-03 나스닥 고점·닷컴 버블 정점"
-     ]
-    },
-    {
-     "month": "2005-08",
-     "dist": 1.59,
-     "state": {
-      "물가상승률": 3.6,
-      "실업률 추세(12개월 평균 대비)": -0.3,
-      "장단기 금리차": 0.8,
-      "신용 스프레드": 1.7,
-      "실질금리": 0.6,
-      "유가 1년 변화": 44.6,
-      "주가 10개월선 대비": 2.6,
-      "주가 1년 수익률": 12.6,
-      "주가 고점 대비": -12.8,
-      "밸류에이션(log CAPE)": 3.3
-     },
-     "fwd": {
-      "S&P500": 8.9,
-      "미국 10년 국채": 0.3,
-      "금": 44.5,
-      "원유": 12.4,
-      "나스닥": 1.5,
-      "S&P500 12개월 내 최대낙폭": -0.9
-     },
-     "events": [
-      "2005-08 허리케인 카트리나"
-     ]
-    },
-    {
-     "month": "2006-04",
-     "dist": 1.6,
-     "state": {
-      "물가상승률": 3.6,
-      "실업률 추세(12개월 평균 대비)": -0.2,
-      "장단기 금리차": 0.4,
-      "신용 스프레드": 1.7,
-      "실질금리": 1.4,
-      "유가 1년 변화": 31.4,
-      "주가 10개월선 대비": 4.0,
-      "주가 1년 수익률": 15.4,
-      "주가 고점 대비": -5.3,
-      "밸류에이션(log CAPE)": 3.3
-     },
-     "fwd": {
-      "S&P500": 15.2,
-      "미국 10년 국채": 7.1,
-      "금": 11.1,
-      "원유": -8.2,
-      "나스닥": 8.7,
-      "S&P500 12개월 내 최대낙폭": -2.9
-     },
-     "events": []
-    },
-    {
-     "month": "2006-01",
-     "dist": 1.62,
-     "state": {
-      "물가상승률": 4.0,
-      "실업률 추세(12개월 평균 대비)": -0.3,
-      "장단기 금리차": 0.2,
-      "신용 스프레드": 1.8,
-      "실질금리": 0.4,
-      "유가 1년 변화": 39.9,
-      "주가 10개월선 대비": 4.9,
-      "주가 1년 수익률": 10.4,
-      "주가 고점 대비": -7.9,
-      "밸류에이션(log CAPE)": 3.3
-     },
-     "fwd": {
-      "S&P500": 14.5,
-      "미국 10년 국채": 2.4,
-      "금": 14.7,
-      "원유": -16.7,
-      "나스닥": 6.9,
-      "S&P500 12개월 내 최대낙폭": -0.1
-     },
-     "events": []
-    },
-    {
-     "month": "1999-11",
-     "dist": 1.73,
-     "state": {
-      "물가상승률": 2.6,
-      "실업률 추세(12개월 평균 대비)": -0.2,
-      "장단기 금리차": 1.0,
-      "신용 스프레드": 2.1,
-      "실질금리": 3.4,
-      "유가 1년 변화": 94.3,
-      "주가 10개월선 대비": 5.1,
-      "주가 1년 수익률": 20.9,
-      "주가 고점 대비": 0.0,
-      "밸류에이션(log CAPE)": 3.8
-     },
-     "fwd": {
-      "S&P500": -4.2,
-      "미국 10년 국채": 8.4,
-      "금": -9.2,
-      "원유": 37.8,
-      "나스닥": -22.1,
-      "S&P500 12개월 내 최대낙폭": -4.2
-     },
-     "events": []
-    },
-    {
-     "month": "2007-11",
-     "dist": 1.76,
-     "state": {
-      "물가상승률": 4.4,
-      "실업률 추세(12개월 평균 대비)": 0.1,
-      "장단기 금리차": 0.9,
-      "신용 스프레드": 2.2,
-      "실질금리": -0.2,
-      "유가 1년 변화": 59.4,
-      "주가 10개월선 대비": -1.2,
-      "주가 1년 수익률": 7.7,
-      "주가 고점 대비": -4.2,
-      "밸류에이션(log CAPE)": 3.2
-     },
-     "fwd": {
-      "S&P500": -38.1,
-      "미국 10년 국채": 8.4,
-      "금": -5.6,
-      "원유": -39.3,
-      "나스닥": -42.3,
-      "S&P500 12개월 내 최대낙폭": -38.1
-     },
-     "events": [
-      "2007-08 서브프라임 위기 본격화"
-     ]
-    },
-    {
-     "month": "2017-01",
-     "dist": 1.83,
-     "state": {
-      "물가상승률": 2.5,
-      "실업률 추세(12개월 평균 대비)": -0.2,
-      "장단기 금리차": 1.9,
-      "신용 스프레드": 2.2,
-      "실질금리": -0.1,
-      "유가 1년 변화": 65.7,
-      "주가 10개월선 대비": 5.7,
-      "주가 1년 수익률": 20.0,
-      "주가 고점 대비": 0.0,
-      "밸류에이션(log CAPE)": 3.3
-     },
-     "fwd": {
-      "S&P500": 26.4,
-      "미국 10년 국채": 1.3,
-      "금": 11.7,
-      "원유": 21.3,
-      "나스닥": 32.0,
-      "S&P500 12개월 내 최대낙폭": 0.0
-     },
-     "events": [
-      "2016-11 트럼프 당선"
-     ]
-    },
-    {
-     "month": "1999-09",
-     "dist": 1.86,
-     "state": {
-      "물가상승률": 2.6,
-      "실업률 추세(12개월 평균 대비)": -0.1,
-      "장단기 금리차": 1.2,
-      "신용 스프레드": 2.3,
-      "실질금리": 3.3,
-      "유가 1년 변화": 59.7,
-      "주가 10개월선 대비": 1.5,
-      "주가 1년 수익률": 27.8,
-      "주가 고점 대비": -6.2,
-      "밸류에이션(log CAPE)": 3.7
-     },
-     "fwd": {
-      "S&P500": 13.3,
-      "미국 10년 국채": 7.0,
-      "금": 3.4,
-      "원유": 41.9,
-      "나스닥": 33.7,
-      "S&P500 12개월 내 최대낙폭": 0.0
-     },
-     "events": []
-    },
-    {
-     "month": "2017-11",
-     "dist": 1.92,
-     "state": {
-      "물가상승률": 2.2,
-      "실업률 추세(12개월 평균 대비)": -0.2,
-      "장단기 금리차": 1.1,
-      "신용 스프레드": 1.9,
-      "실질금리": 0.2,
-      "유가 1년 변화": 24.0,
-      "주가 10개월선 대비": 6.1,
-      "주가 1년 수익률": 22.9,
-      "주가 고점 대비": 0.0,
-      "밸류에이션(log CAPE)": 3.4
-     },
-     "fwd": {
-      "S&P500": 6.3,
-      "미국 10년 국채": -2.6,
-      "금": -4.8,
-      "원유": 0.6,
-      "나스닥": 6.6,
-      "S&P500 12개월 내 최대낙폭": 0.0
-     },
-     "events": [
-      "2017-12 비트코인 첫 버블 정점",
-      "2018-02 볼마게돈"
-     ]
-    },
-    {
-     "month": "1996-10",
-     "dist": 1.92,
-     "state": {
-      "물가상승률": 3.1,
-      "실업률 추세(12개월 평균 대비)": -0.2,
-      "장단기 금리차": 1.5,
-      "신용 스프레드": 1.5,
-      "실질금리": 3.5,
-      "유가 1년 변화": 42.8,
-      "주가 10개월선 대비": 6.8,
-      "주가 1년 수익률": 24.1,
-      "주가 고점 대비": 0.0,
-      "밸류에이션(log CAPE)": 3.3
-     },
-     "fwd": {
-      "S&P500": 32.1,
-      "미국 10년 국채": 10.3,
-      "금": -14.7,
-      "원유": -14.6,
-      "나스닥": 30.5,
-      "S&P500 12개월 내 최대낙폭": 0.0
-     },
-     "events": [
-      "1996-12 비이성적 과열 연설"
-     ]
-    },
-    {
-     "month": "1996-12",
-     "dist": 1.93,
-     "state": {
-      "물가상승률": 3.4,
-      "실업률 추세(12개월 평균 대비)": -0.0,
-      "장단기 금리차": 1.4,
-      "신용 스프레드": 1.6,
-      "실질금리": 2.9,
-      "유가 1년 변화": 33.4,
-      "주가 10개월선 대비": 9.5,
-      "주가 1년 수익률": 23.0,
-      "주가 고점 대비": -2.0,
-      "밸류에이션(log CAPE)": 3.3
-     },
-     "fwd": {
-      "S&P500": 33.4,
-      "미국 10년 국채": 10.2,
-      "금": -21.7,
-      "원유": -27.8,
-      "나스닥": 21.6,
-      "S&P500 12개월 내 최대낙폭": 0.0
-     },
-     "events": [
-      "1996-12 비이성적 과열 연설"
-     ]
-    }
-   ]
-  },
-  "long": {
-   "as_of": "2026-11",
-   "cape": 39.4,
-   "expected": 3.7,
-   "low": 0.3,
-   "high": 7.1,
-   "hist_avg": 10.8,
-   "skill": 0.24,
-   "corr": 0.73,
-   "months": 503,
-   "series": {
-    "m": [
-     "1975-01",
-     "1975-04",
-     "1975-07",
-     "1975-10",
-     "1976-01",
-     "1976-04",
-     "1976-07",
-     "1976-10",
-     "1977-01",
-     "1977-04",
-     "1977-07",
-     "1977-10",
-     "1978-01",
-     "1978-04",
-     "1978-07",
-     "1978-10",
-     "1979-01",
-     "1979-04",
-     "1979-07",
-     "1979-10",
-     "1980-01",
-     "1980-04",
-     "1980-07",
-     "1980-10",
-     "1981-01",
-     "1981-04",
-     "1981-07",
-     "1981-10",
-     "1982-01",
-     "1982-04",
-     "1982-07",
-     "1982-10",
-     "1983-01",
-     "1983-04",
-     "1983-07",
-     "1983-10",
-     "1984-01",
-     "1984-04",
-     "1984-07",
-     "1984-10",
-     "1985-01",
-     "1985-04",
-     "1985-07",
-     "1985-10",
-     "1986-01",
-     "1986-04",
-     "1986-07",
-     "1986-10",
-     "1987-01",
-     "1987-04",
-     "1987-07",
-     "1987-10",
-     "1988-01",
-     "1988-04",
-     "1988-07",
-     "1988-10",
-     "1989-01",
-     "1989-04",
-     "1989-07",
-     "1989-10",
-     "1990-01",
-     "1990-04",
-     "1990-07",
-     "1990-10",
-     "1991-01",
-     "1991-04",
-     "1991-07",
-     "1991-10",
-     "1992-01",
-     "1992-04",
-     "1992-07",
-     "1992-10",
-     "1993-01",
-     "1993-04",
-     "1993-07",
-     "1993-10",
-     "1994-01",
-     "1994-04",
-     "1994-07",
-     "1994-10",
-     "1995-01",
-     "1995-04",
-     "1995-07",
-     "1995-10",
-     "1996-01",
-     "1996-04",
-     "1996-07",
-     "1996-10",
-     "1997-01",
-     "1997-04",
-     "1997-07",
-     "1997-10",
-     "1998-01",
-     "1998-04",
-     "1998-07",
-     "1998-10",
-     "1999-01",
-     "1999-04",
-     "1999-07",
-     "1999-10",
-     "2000-01",
-     "2000-04",
-     "2000-07",
-     "2000-10",
-     "2001-01",
-     "2001-04",
-     "2001-07",
-     "2001-10",
-     "2002-01",
-     "2002-04",
-     "2002-07",
-     "2002-10",
-     "2003-01",
-     "2003-04",
-     "2003-07",
-     "2003-10",
-     "2004-01",
-     "2004-04",
-     "2004-07",
-     "2004-10",
-     "2005-01",
-     "2005-04",
-     "2005-07",
-     "2005-10",
-     "2006-01",
-     "2006-04",
-     "2006-07",
-     "2006-10",
-     "2007-01",
-     "2007-04",
-     "2007-07",
-     "2007-10",
-     "2008-01",
-     "2008-04",
-     "2008-07",
-     "2008-10",
-     "2009-01",
-     "2009-04",
-     "2009-07",
-     "2009-10",
-     "2010-01",
-     "2010-04",
-     "2010-07",
-     "2010-10",
-     "2011-01",
-     "2011-04",
-     "2011-07",
-     "2011-10",
-     "2012-01",
-     "2012-04",
-     "2012-07",
-     "2012-10",
-     "2013-01",
-     "2013-04",
-     "2013-07",
-     "2013-10",
-     "2014-01",
-     "2014-04",
-     "2014-07",
-     "2014-10",
-     "2015-01",
-     "2015-04",
-     "2015-07",
-     "2015-10",
-     "2016-01",
-     "2016-04",
-     "2016-07",
-     "2016-10"
-    ],
-    "pred": [
-     20.7,
-     18.5,
-     17.4,
-     18.4,
-     17.1,
-     16.3,
-     16.2,
-     16.8,
-     16.7,
-     18.0,
-     18.1,
-     19.5,
-     20.5,
-     20.5,
-     20.2,
-     20.1,
-     20.6,
-     20.9,
-     21.6,
-     21.9,
-     21.5,
-     23.6,
-     21.1,
-     20.1,
-     20.2,
-     20.5,
-     21.8,
-     23.5,
-     24.1,
-     24.4,
-     26.0,
-     22.6,
-     21.0,
-     19.5,
-     18.6,
-     18.6,
-     18.7,
-     19.6,
-     20.1,
-     18.3,
-     17.3,
-     16.4,
-     15.5,
-     15.9,
-     14.3,
-     12.1,
-     12.0,
-     12.2,
-     10.7,
-     9.5,
-     8.5,
-     10.1,
-     11.8,
-     11.2,
-     11.0,
-     10.7,
-     10.5,
-     9.9,
-     8.7,
-     8.2,
-     8.7,
-     8.9,
-     8.1,
-     10.6,
-     9.9,
-     7.8,
-     7.9,
-     7.7,
-     6.7,
-     7.0,
-     6.8,
-     7.0,
-     6.4,
-     6.3,
-     6.3,
-     5.9,
-     5.8,
-     6.6,
-     6.6,
-     6.4,
-     6.5,
-     5.7,
-     4.7,
-     4.4,
-     4.0,
-     3.7,
-     4.0,
-     3.2,
-     2.4,
-     2.8,
-     0.7,
-     0.8,
-     0.8,
-     -0.7,
-     -0.9,
-     0.6,
-     -1.5,
-     -2.0,
-     -2.2,
-     -1.1,
-     -1.8,
-     -1.6,
-     -1.2,
-     -0.2,
-     0.6,
-     2.4,
-     2.5,
-     3.9,
-     3.3,
-     3.9,
-     6.3,
-     7.1,
-     6.6,
-     6.9,
-     5.8,
-     5.4,
-     4.7,
-     5.1,
-     5.6,
-     5.8,
-     5.4,
-     5.9,
-     5.6,
-     6.2,
-     5.6,
-     5.8,
-     6.5,
-     5.8,
-     5.6,
-     5.7,
-     5.7,
-     5.8,
-     7.1,
-     7.3,
-     8.4,
-     10.8,
-     11.5,
-     11.6,
-     10.5,
-     9.0,
-     8.4,
-     7.7,
-     8.8,
-     8.0,
-     7.1,
-     7.0,
-     7.3,
-     8.5,
-     7.9,
-     7.6,
-     8.0,
-     7.7,
-     7.6,
-     7.3,
-     6.9,
-     6.7,
-     6.3,
-     6.3,
-     5.9,
-     6.2,
-     5.7,
-     5.6,
-     5.8,
-     6.2,
-     6.7,
-     6.0,
-     5.7,
-     5.8
-    ],
-    "actual": [
-     14.2,
-     13.1,
-     12.8,
-     12.9,
-     13.1,
-     14.1,
-     13.9,
-     14.0,
-     15.1,
-     16.6,
-     17.2,
-     16.8,
-     15.9,
-     15.7,
-     15.6,
-     15.4,
-     16.2,
-     16.4,
-     17.6,
-     17.1,
-     16.0,
-     16.8,
-     15.9,
-     13.1,
-     14.2,
-     15.1,
-     15.9,
-     16.8,
-     17.5,
-     17.7,
-     18.6,
-     16.1,
-     15.6,
-     14.5,
-     14.1,
-     14.5,
-     14.8,
-     14.7,
-     15.3,
-     14.6,
-     14.0,
-     14.4,
-     14.7,
-     15.4,
-     15.1,
-     13.8,
-     13.5,
-     14.7,
-     14.6,
-     13.8,
-     15.0,
-     15.6,
-     17.7,
-     18.9,
-     18.5,
-     17.9,
-     18.9,
-     18.8,
-     17.4,
-     17.8,
-     18.4,
-     18.8,
-     17.7,
-     19.4,
-     17.4,
-     15.3,
-     14.5,
-     12.8,
-     13.0,
-     12.2,
-     10.1,
-     9.9,
-     9.0,
-     9.7,
-     10.3,
-     10.4,
-     10.9,
-     11.4,
-     11.1,
-     11.0,
-     11.5,
-     10.3,
-     10.0,
-     9.3,
-     9.0,
-     8.9,
-     8.9,
-     8.6,
-     7.9,
-     8.0,
-     6.0,
-     7.1,
-     5.1,
-     3.9,
-     2.9,
-     0.4,
-     -2.6,
-     -2.5,
-     -1.2,
-     -0.9,
-     -0.8,
-     -0.2,
-     -0.8,
-     -0.0,
-     1.3,
-     2.8,
-     2.6,
-     3.7,
-     3.5,
-     4.7,
-     6.3,
-     6.9,
-     7.9,
-     7.9,
-     7.6,
-     7.5,
-     6.8,
-     7.7,
-     8.0,
-     8.2,
-     7.6,
-     8.3,
-     7.7,
-     7.8,
-     6.5,
-     6.9,
-     7.7,
-     6.7,
-     7.0,
-     7.2,
-     7.7,
-     7.5,
-     9.8,
-     9.0,
-     10.7,
-     13.2,
-     15.0,
-     15.3,
-     14.0,
-     13.7,
-     14.0,
-     11.7,
-     13.8,
-     13.0,
-     13.5,
-     14.2,
-     15.3,
-     16.2,
-     15.4,
-     13.7,
-     13.8,
-     12.8,
-     12.7,
-     12.2,
-     12.7,
-     11.2,
-     12.6,
-     12.4,
-     13.2,
-     13.0,
-     13.8,
-     12.3,
-     13.7,
-     14.6,
-     15.6,
-     15.3,
-     15.1,
-     15.4
-    ]
-   }
-  },
-  "scores": {
-   "S&P500": {
-    "months": 610,
-    "brier": 0.1857,
-    "brier_base": 0.1506,
-    "skill": -0.233,
-    "ic": -0.09,
-    "hit": 0.785,
-    "low_n": 25,
-    "low_avg": 16.1,
-    "high_n": 439,
-    "high_avg": 12.3,
-    "all_avg": 13.2
-   },
-   "미국 10년 국채": {
-    "months": 610,
-    "brier": 0.1942,
-    "brier_base": 0.1826,
-    "skill": -0.064,
-    "ic": 0.004,
-    "hit": 0.738,
-    "low_n": 25,
-    "low_avg": 4.8,
-    "high_n": 491,
-    "high_avg": 7.3,
-    "all_avg": 6.7
-   },
-   "금": {
-    "months": 609,
-    "brier": 0.2766,
-    "brier_base": 0.2573,
-    "skill": -0.075,
-    "ic": -0.06,
-    "hit": 0.562,
-    "low_n": 129,
-    "low_avg": 6.5,
-    "high_n": 264,
-    "high_avg": 12.2,
-    "all_avg": 9.1
-   },
-   "원유": {
-    "months": 609,
-    "brier": 0.302,
-    "brier_base": 0.2683,
-    "skill": -0.126,
-    "ic": -0.051,
-    "hit": 0.458,
-    "low_n": 302,
-    "low_avg": 6.4,
-    "high_n": 96,
-    "high_avg": 3.2,
-    "all_avg": 9.5
-   }
-  }
- }
+ "forecast": null
 }
